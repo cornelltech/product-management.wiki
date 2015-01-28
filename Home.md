@@ -12,17 +12,17 @@ Prework:
 
 Discussion (30m):
 
-* Introduction to product management
-
-    * What is a PM? (Hint: It’s not a Project Manager)
-    * The Product part vs the Management part
-    * What does a PM do and not do
-
 * Preview of the entire course
 
     * This is a studio-style, active course
     * Teams will start end-to-end PMing immediately on their startup projects
     * Teams will blog their progress
+
+* Introduction to product management
+
+    * What is a PM? (Hint: It’s not a Project Manager)
+    * The Product part vs the Management part
+    * What does a PM do and not do
 
 * Lecture on directionality
 
