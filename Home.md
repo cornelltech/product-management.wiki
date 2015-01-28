@@ -55,3 +55,5 @@ Recommended reading:
 * [The DNA of Product Management](https://www.linkedin.com/pulse/20121102003945-7298-the-dna-of-product-management) - Hunter Walk
 * [What is Product Management](http://www.sachinrekhi.com/blog/2013/01/28/what-is-product-management) - Sachin Rekhi
 * [Get One Thing Right](https://medium.com/@dunn/get-one-thing-right-89390244c553) - Andy Dunn
+
+_The remainder of the syllabus will be posted shortly._
