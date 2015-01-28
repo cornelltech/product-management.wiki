@@ -20,9 +20,9 @@ Discussion (30m):
 
 * Preview of the entire course
 
-    * This is a studio-style, active course.
+    * This is a studio-style, active course
     * Teams will start end-to-end PMing immediately on their startup projects
-    * Teams will blog their progress.
+    * Teams will blog their progress
 
 * Lecture on directionality
 
