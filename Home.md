@@ -29,6 +29,7 @@ Discussion (30m):
     * [Illustration](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fthe-year-of-the-looking-glass%2Fjunior-designers-vs-senior-designers-fbe483d3b51e&sa=D&sntz=1&usg=AFQjCNHwRz8ZKraslMbzcaFb5Q7M5bBASA) that this is not a linear process!
     * Xeno’s paradox
     * @Goldman Fog metaphor
+    * Scaffolding
 
 * Q&A
 
