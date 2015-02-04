@@ -13,31 +13,24 @@ Prework:
 Discussion (30m):
 
 * Preview of the entire course
-
     * This is a studio-style, active course
     * Teams will start end-to-end PMing immediately on their startup projects
     * Teams will blog their progress
-
 * Introduction to product management
-
     * What is a PM? (hint: it’s not a Project Manager)
     * The Product part vs the Management part
     * What does a PM do and not do
     * Heads up vs heads down
-
 * Lecture on directionality
-
     * [Illustration](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fthe-year-of-the-looking-glass%2Fjunior-designers-vs-senior-designers-fbe483d3b51e&sa=D&sntz=1&usg=AFQjCNHwRz8ZKraslMbzcaFb5Q7M5bBASA) that this is not a linear process!
     * @goldman’s fog metaphor
     * Xeno’s paradox
     * Scaffolding
-
 * Q&A
 
 Crit (30m):
 
 * Instructors guide a student team, via leading questions, through a process to develop their product strategy, including:
-
     * Product narrative (or thesis)
     * Goals and non-goals, strategic goals vs quantitative-key-result goals (using stickies)
     * Feature ideation, must-haves and nice-to-haves (linked to goals)
@@ -76,32 +69,20 @@ Exercise (20m):
 Discussion (20m):
 
 * Students volunteer insights from the exercise (5m)
-
 * Lecture on system diagrams and strategic questions (15m)
-
     * System diagram for eco-cups, for a search engine, etc.
-
     * Product fit
-
         * Product-market fit
-
             * Value propositions
-
             * Adoption curves
-
             * Wedges
-
             * Exploratory field research
-
             * Speed vs timing
-
         * Product-founder fit
 
 Crit (20m):
 
 * Instructors guide a student team, via leading questions, through the creation of their system diagram, which prompts strategic questions
-
-		
 
 Exercise (60m):
 
@@ -110,17 +91,13 @@ Exercise (60m):
 Homework:
 
 * Teams should complete their system diagrams and strategic questions, gather data or develop insights to address their strategic questions, and update their pitch and deck accordingly
-
 * Write your weekly blog post
 
 Recommended reading:
 
 * [What I Learned Building Medium (So Far)](https://medium.com/@ev/what-i-learned-building-medium-so-far-4191574378) - Evan Williams
-
 * [The Messy Minds of Creative People](http://blogs.scientificamerican.com/beautiful-minds/2014/12/24/the-messy-minds-of-creative-people/) - Scott Barry Kaufman
-
 * [Reverse Network Effects: Why Today’s Social Networks Can Fail As They Grow Larger](http://www.wired.com/2014/03/reverse-network-effects-todays-social-networks-can-fail-grow-larger/) - Sangeet Paul Choudary
-
 * [Emergence](http://www.radiolab.org/story/91500-emergence/) - Radiolab podcast
 
 ### Session 3: Product + Design
@@ -132,101 +109,61 @@ Learning objectives:
 Prework:
 
 * Come to class with an idea of what the first version of your product should be
-
 * Read and internalize the Product Design Sprint process, we will be doing a version of it in class under intense time pressure: [The Product Design Sprint](http://www.gv.com/lib/the-product-design-sprint-a-five-day-recipe-for-startups) - Google Ventures / Jake Knapp
 
 Discussion (30m):
 
 * "You are all on teams with no designer, that’s a big problem" 
-
 * Lecture on product design and development toolbox—creating a design culture within the entire organization
-
     * Diagramming
-
     * Storyboarding
-
     * Story-mapping
-
     * Wireframing
-
     * Prototyping
-
         * lo-fi, med-fi, and hi-fi
-
         * narrative-complete prototypes
-
     * Iterating
-
     * Sharing
-
     * Problem solving
-
 * Lecture on design quality
-
     * Actionable design
-
         * Needs and actors
-
         * Flow
-
             * Entrances and exits
-
             * No dead-ends, closed loops
-
         * Call-to-action
-
     * Simplicity in design
-
         * Remove friction
-
         * No design is the best design
-
     * User-centered design
-
         * Smile test (delighting users)
-
         * User feedback
 
 Exercise (90m):
 
 * Instead of having a crit this week to make an example of one team, we are inviting local designers to class to help teams design their products, and will devote more time to the exercise
-
 * Teams work through a design process including:
-
     * Identifying needs and actors
-
     * Creating a flow diagram
-
     * Creating a storyboard with wireframes
-
     * Analyzing the storyboard:
-
         * Does it "compile"?
-
         * Where do users enter and exit?
-
         * Where are the calls-to-action?
-
         * Where can friction be removed?
-
         * What are the problems with the design?
-
         * How can we user test the design? 
 
 Homework:
 
 * Heading into the Studio Spring, create a medium-fi prototype based on your storyboard, and update your pitch and deck with your latest insights and open issues
-
 * Write your weekly blog post
 
 Recommended reading:
 
 * [The Product Design Sprint](http://www.gv.com/lib/the-product-design-sprint-a-five-day-recipe-for-startups) - Google Ventures / Jake Knapp
-
 * [The Design of Everyday Things](http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/) - Don Norman
-
 * [The Five Most Common Design Mistakes](https://medium.com/the-year-of-the-looking-glass/the-5-most-common-mistakes-in-design-52816ab77b3d) - Julie Zhou
-
 * [#13 Fake It Til You Make It](http://gimletmedia.com/episode/13-fake-it-til-you-make-it/) - StartUp podcast
 
 ### Session 4: Product + Development
@@ -242,27 +179,16 @@ Prework:
 Discussion (20m):
 
 * Lecture on how to roadmap products
-
     * Idea map: goals vs features
-
     * Impact map: impact vs complexity quadrant (coded against goals)
-
     * Stack ranking (prioritizing) features (given goals, impact, and complexity)
-
     * Managing the process
-
         * Breaking down big features
-
             * Using point systems
-
         * Making feature simpler (less scope, less scale)
-
         * Calling out big or risky features and reassesing before any work is done
-
         * Avoiding rat-holing
-
         * Avoiding launch exposure and brittleness
-
         * Leading by building consensus (through transparent decision making)
 
 Crit (20m):
@@ -276,7 +202,6 @@ Exercise (80m):
 Homework:
 
 * Teams complete their product roadmaps and integrate them into their pitches and decks
-
 * Write your weekly blog post
 
 Recommended reading:
@@ -296,91 +221,50 @@ Prework:
 Discussion (30m):
 
 * Lecture on productivity
-
     * Developing the product
-
         * Pace and cadence
-
             * Traction control (setting speed, responding to friction and roadblocks)
-
             * Time estimation and scheduling
-
             * Weekly progress
-
         * Methodology
-
             * Scaffolding
-
             * Agile vs waterfall vs evolutionary
-
             * Point systems
-
             * PRDs (or not)
-
             * Feature creep
-
             * Pair programming
-
             * Deployment strategies
-
             * Project management and tracking
-
                 * How detailed to get
-
         * Firefighting
-
             * When to firefight
-
             * Situation control while firefighting
-
         * Bugfixing
-
             * When to fix bugs
-
             * Which bugs to fix
-
         * Retrospective process
-
             * Blameless postmortem (John Alspaw)
-
     * Managing the team
-
         * Without authority, buy-in, persuasion
-
         * Setting team tone
-
             * Reminding team of vision day-to-day
-
             * How to measure buy in to vision
-
             * Assessing a team’s skill
-
         * Interpersonal dynamics
-
             * Reflective listening
-
             * When to 1:1, how to be effective
-
             * Conflict resolution and mediation
-
             * Sensing who likes what
-
         * Structures
-
             * Meetings, standups, postmortems, reviews, all-hands, TGIF
-
             * Verbal vs written communication
 
 Crit (30m):
 
 * Instructors facilitate a post-mortem of two teams, reviewing:
-
     * The current goals given the product roadmap
-
     * The active development plan (as seen in Trello or another tool)
-
     * The team’s development process—how they are tracking and discussing performance
-
     * Any roadblocks or remaining unknowns
 
 Exercise (60m):
@@ -394,9 +278,7 @@ Homework:
 Recommended reading:
 
 * [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw
-
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
-
 * TBD
 
 ### Session 6: Product + Data
@@ -412,51 +294,28 @@ Prework:
 Discussion (20m):
 
 * Lecture on data
-
     * Data is everywhere
-
         * Internal Team
-
         * External Users
-
         * Competitors
-
     * Qualitative data
-
         * User research
-
         * Usability testing
-
         * Diaries
-
         * Log analysis
-
     * Quantitative data
-
         * Surveys
-
         * Instrumentation
-
         * System performance
-
         * KPIs
-
         * User conversion and user funnels
-
         * Adoption
-
         * Dashboards
-
             * Live dashboards vs email reports
-
         * Data visualization
-
         * A/B testing (myths, facts, controversies)
-
     * Causation vs correlation
-
     * Ways to collect data before launch (subversive launch)
-
         * Sign-up forms, waitlists
 
 Crit (30m):
@@ -470,9 +329,7 @@ Exercise (70m):
 Homework:
 
 * Create a medium-fi product dashboard and add to appendix of deck
-
 * Execute some form of offline data collection (e.g., a survey) and incorporate findings into deck
-
 * Write your weekly blog post
 
 Recommended reading:
@@ -488,53 +345,31 @@ Learning objectives:
 Prework:
 
 * At this point in the semester, teams are beginning to think about the go-to-market strategy for their product (and in some cases, the life of their startup project after graduation)
-
-* Teams should bring their system dynamics graphs they created as homework for Session 2.
+* Teams should bring their system diagrams they created as homework for Session 2.
 
 Discussion (10m):
 
 * Lecture on launching products
-
     * The pre-launch checklist
-
         * Warranty and liability
-
             * TOS
-
         * Intellectual property
-
             * Patents
-
             * Trade secrets
-
             * Open source
-
         * Consumer ethics
-
             * Privacy
-
             * Transparency and accessibility of data
-
         * Security
-
         * Compliance 
-
             * Money transfer and handling
-
             * Due diligence on users
-
             * HIPPA
-
         * User Support and customer service
-
         * Community management and advocacy
-
         * How to work with your legal team
-
         * Reading contracts from a PM point of view
-
         * Public relations and product marketing
-
         * Business development
 
 Crit (50m):
@@ -548,7 +383,6 @@ Exercise (60m):
 Homework:
 
 * Add your pre-launch checklist to the appendix of your deck
-
 * Write your weekly blog post
 
 Recommended reading:
