@@ -78,6 +78,7 @@ Discussion (20m):
             * Wedges
             * Exploratory field research
             * Speed vs timing
+            * Feature-complete vs narrative-complete
         * Product-founder fit
 
 Crit (20m):
