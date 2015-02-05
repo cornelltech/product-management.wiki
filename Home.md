@@ -60,7 +60,7 @@ Learning objectives:
 
 Prework:
 
-* Come to class prepared to give a 2m verbal pitch about your product (and every student on the team should be able to give the pitch)
+* Come to class prepared to give a 2m verbal pitch about your product—every student on the team should be able to give the pitch
 
 Exercise (20m):
 
