@@ -70,16 +70,14 @@ Discussion (20m):
 
 * Students volunteer insights from the exercise (5m)
 * Lecture on system diagrams and strategic questions (15m)
-    * System diagram for eco-cups, for a search engine, etc.
-    * Product fit
-        * Product-market fit
-            * Value propositions
-            * Adoption curves
-            * Wedges
-            * Exploratory field research
-            * Speed vs timing
-            * Feature-complete vs narrative-complete
-        * Product-founder fit
+    * System diagram for a search engine
+    * Directionality
+        * Wedges
+        * Value propositions
+        * Exploratory field research
+        * Product strategy (vision + goals) vs product roadmap (features + mvp)
+        * Feature-complete vs narrative-complete
+        * Testing product-market fit
 
 Crit (20m):
 
@@ -227,6 +225,7 @@ Discussion (30m):
             * Traction control (setting speed, responding to friction and roadblocks)
             * Time estimation and scheduling
             * Weekly progress
+            * Speed vs timing
         * Methodology
             * Scaffolding
             * Agile vs waterfall vs evolutionary
