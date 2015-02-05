@@ -56,7 +56,7 @@ Recommended reading:
 
 Learning objectives:
 
-* Students learn about system dynamics and continue to develop their product strategies with greater insight
+* Students learn about system diagrams and continue to develop their product strategies with greater insight
 
 Prework:
 
