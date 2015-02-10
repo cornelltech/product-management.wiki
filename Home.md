@@ -280,6 +280,7 @@ Recommended reading:
 
 * [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
+* [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
 * TBD
 
 ### Session 6: Product + Data
