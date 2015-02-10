@@ -229,6 +229,7 @@ Discussion (30m):
         * Methodology
             * Scaffolding
             * Agile vs waterfall vs evolutionary
+            * Build the right thing vs build the thing right
             * Point systems
             * PRDs (or not)
             * Feature creep
