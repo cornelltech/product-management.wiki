@@ -138,10 +138,8 @@ Discussion (30m):
         * Smile test (delighting users)
         * User feedback
 
-Exercise (90m):
-
-* Instead of having a crit this week to make an example of one team, we are inviting local designers to class to help teams design their products, and will devote more time to the exercise
-* Teams work through a design process including:
+Crit (30m):
+* Instructors guide a student team, via leading questions, through a process to develop their product design, including:
     * Identifying needs and actors
     * Creating a flow diagram
     * Creating a storyboard with wireframes
@@ -152,6 +150,9 @@ Exercise (90m):
         * Where can friction be removed?
         * What are the problems with the design?
         * How can we user test the design? 
+
+Exercise (60m):
+* Teams design their product using the process demonstrated in the crit above.
 
 Homework:
 
