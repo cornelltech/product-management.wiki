@@ -139,24 +139,33 @@ Discussion (30m):
         * User feedback
 
 Crit (30m):
-* Instructors guide a student team, via leading questions, through a process to develop their product design, including:
-    * Identifying needs and actors
-    * Creating a flow diagram
-    * Creating a storyboard with wireframes
-    * Analyzing the storyboard:
-        * Does it "compile"?
+* Instructors guide a student team, via leading questions, through a process to develop their product design: 
+    * Determine core user story: what story proves the narrative (10m)
+        * How Might We: look back at system diagram and choose actors to engage
+    * Sketch out flow of user story with stickies (20m)
+        * Choose key flow of user story (1–2 steps)
+
+Exercise (1h 15m):
+* Teams design their product using the process demonstrated in the crit above:
+    * Determine core user story: what story proves the narrative (10m)
+        * How Might We: look back at system diagram and choose actors to engage
+    * Sketch out flow of user story with stickies (20m)
+        * Choose key flow of user story (1–2 steps)
+* Fast sketch your flow (45m)
+    * INDIVIDUALLY: Create a Mind Map (10m), sketching ideas freeform
+    * INDIVIDUALLY: Crazy 8 with stickies (5m)
+    * COOPERATIVELY: Sketch a flow storyboard (15m)
+    * Pause and look at your collective designs, write notes (8m)
+        * Does the flow make sense (i.e., does it “compile”)?
         * Where do users enter and exit?
         * Where are the calls-to-action?
         * Where can friction be removed?
-        * What are the problems with the design?
-        * How can we user test the design? 
-
-Exercise (60m):
-* Teams design their product using the process demonstrated in the crit above.
 
 Homework:
-
-* Heading into the Studio Spring, create a medium-fi prototype based on your storyboard, and update your pitch and deck with your latest insights and open issues
+* Share and critique your flow storyboard with another team
+* Try the fast sketch process on another part of your product narrative
+* Think about how you can user test the prototype
+* Heading into the Studio Sprint, create a medium-fi prototype based on your storyboard, and update your pitch and deck with your latest insights and open issues. 
 * Write your weekly blog post
 
 Readings:
