@@ -45,7 +45,7 @@ Homework:
 * Teams should complete their product strategies and gather data to address any assumptions and unknowns they identified
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * [A Product Manager’s Job](https://medium.com/@joshelman/a-product-managers-job-63c09a43d0ec) - Josh Elman
 * [The DNA of Product Management](https://www.linkedin.com/pulse/20121102003945-7298-the-dna-of-product-management) - Hunter Walk
@@ -92,7 +92,7 @@ Homework:
 * Teams should complete their system diagrams and strategic questions, gather data or develop insights to address their strategic questions, and update their pitch and deck accordingly
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * [What I Learned Building Medium (So Far)](https://medium.com/@ev/what-i-learned-building-medium-so-far-4191574378) - Evan Williams
 * [The Messy Minds of Creative People](http://blogs.scientificamerican.com/beautiful-minds/2014/12/24/the-messy-minds-of-creative-people/) - Scott Barry Kaufman
@@ -159,7 +159,7 @@ Homework:
 * Heading into the Studio Spring, create a medium-fi prototype based on your storyboard, and update your pitch and deck with your latest insights and open issues
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * [The Product Design Sprint](http://www.gv.com/lib/the-product-design-sprint-a-five-day-recipe-for-startups) - Google Ventures / Jake Knapp
 * [The Design of Everyday Things](http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/) - Don Norman
@@ -204,7 +204,7 @@ Homework:
 * Teams complete their product roadmaps and integrate them into their pitches and decks
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * TBD
 
@@ -277,7 +277,7 @@ Homework:
 
 * Identify a few ways to improve your team’s productivity and write about it in your weekly blog
 
-Recommended reading:
+Readings:
 
 * [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
@@ -335,7 +335,7 @@ Homework:
 * Execute some form of offline data collection (e.g., a survey) and incorporate findings into deck
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * TBD
 
@@ -388,6 +388,6 @@ Homework:
 * Add your pre-launch checklist to the appendix of your deck
 * Write your weekly blog post
 
-Recommended reading:
+Readings:
 
 * TBD
