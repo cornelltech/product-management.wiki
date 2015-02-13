@@ -160,6 +160,7 @@ Exercise (1h 15m):
         * Where do users enter and exit?
         * Where are the calls-to-action?
         * Where can friction be removed?
+        * What do users experience/feel at each step?
 
 Homework:
 * Share and critique your flow storyboard with another team
