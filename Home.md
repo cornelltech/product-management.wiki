@@ -220,6 +220,7 @@ Readings:
 * [Manage your time like Google invests its resources: 70/20/10](https://medium.com/@noah_weiss/manage-your-time-like-google-invests-its-resources-70-20-10-3bb4d600abaa) - Noah Weiss
 * [Babe Ruth and Feature Lists](https://medium.com/bringing-the-donuts/babe-ruth-and-feature-lists-1818bb8c6ca8) - Ken Norton
 * ["Shipping beats perfection" explained](http://bjk5.com/post/60760280107/shipping-beats-perfection-explained) - Ben Kamens
+* [Product Strategy Means Saying No](http://blog.intercom.io/product-strategy-means-saying-no/) - Des Traynor
 
 ### Session 5: Product + Productivity
 
