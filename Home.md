@@ -188,8 +188,9 @@ Prework:
 
 Discussion (20m):
 
+* Product development vs software development
 * Lecture on how to roadmap products
-    * Idea map: goals vs features
+    * Goals vs features
     * Impact map: impact vs complexity quadrant (coded against goals)
     * Stack ranking (prioritizing) features (given goals, impact, and complexity)
     * Managing the process
@@ -199,13 +200,23 @@ Discussion (20m):
         * Calling out big or risky features and reassesing before any work is done
         * Avoiding rat-holing
         * Avoiding launch exposure and brittleness
+        * Tracking open issues
         * Leading by building consensus (through transparent decision making)
+    * Defining launches
+        * Identifying audiences
+        * Identifying the feature set to launch (the “MVP”) for the target audience
+            * Feature-complete vs narrative complete
+        * Product quality for the target audience
 
 Crit (20m):
 
-* Instructors guide a student team, via leading questions, through the process of creating an idea map and impact map and prioritizing features
+* Instructors guide a student team, via leading questions, through the process of creating an impact map and prioritizing features
 
-Exercise (80m):
+Panel (20m):
+
+* Q&A with Google APMs
+
+Exercise (60m):
 
 * Teams develop their product roadmaps using the process demonstrated in the crit above
 
