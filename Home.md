@@ -176,7 +176,7 @@ Readings:
 * [The Five Most Common Design Mistakes](https://medium.com/the-year-of-the-looking-glass/the-5-most-common-mistakes-in-design-52816ab77b3d) - Julie Zhou
 * [#13 Fake It Til You Make It](http://gimletmedia.com/episode/13-fake-it-til-you-make-it/) - StartUp podcast
 
-### Session 4: Product + Prioritization
+### Session 4: Product + Priorities
 
 Learning objectives:
 
@@ -202,6 +202,7 @@ Discussion (20m):
         * Avoiding launch exposure and brittleness
         * Tracking open issues
         * Leading by building consensus (through transparent decision making)
+        * Feature creep
     * Defining launches
         * Identifying audiences
         * Identifying the feature set to launch (the “MVP”) for the target audience
@@ -237,77 +238,80 @@ Readings:
 
 Learning objectives:
 
-* Students learn about product development performance and post-mortem their performance
+* Students learn how to make consistent forward progress developing their products
 
 Prework:
 
-* At this point in the semester, teams should be well into building their products
+* At this point in the semester, teams should have started building their products
 
 Discussion (30m):
 
-* Lecture on productivity
-    * Developing the product
-        * Pace and cadence
-            * Traction control (setting speed, responding to friction and roadblocks)
-            * Time estimation and scheduling
-            * Weekly progress
-            * Speed vs timing
-        * Methodology
-            * Scaffolding
-            * Agile vs waterfall vs evolutionary
+* Developing the product
+    * Given a set of prioritized features... (from last session)
+        * Time estimation and scheduling
+        * Traction control (setting speed, responding to slippery conditions and roadblocks)
+        * Pace, cadence, rhythm, momentum
+        * Tradeoffs:
             * Build the right thing vs build the thing right
-            * Point systems
+            * Speed vs timing
+    * Methodologies
+        * There are many:
+            * Agile vs waterfall vs evolutionary
             * PRDs (or not)
-            * Feature creep
-            * Pair programming
-            * Deployment strategies
+            * Point systems
             * Project management and tracking
                 * How detailed to get
-        * Firefighting
-            * When to firefight
-            * Situation control while firefighting
-        * Bugfixing
-            * When to fix bugs
-            * Which bugs to fix
-        * Retrospective process
-            * Blameless postmortem (John Alspaw)
-    * Managing the team
-        * Without authority, buy-in, persuasion
-        * Setting team tone
-            * Reminding team of vision day-to-day
-            * How to measure buy in to vision
-            * Assessing a team’s skill
-        * Interpersonal dynamics
-            * Reflective listening
-            * When to 1:1, how to be effective
-            * Conflict resolution and mediation
-            * Sensing who likes what
-        * Structures
-            * Meetings, standups, postmortems, reviews, all-hands, TGIF
-            * Verbal vs written communication
+            * Team meetings and standups
+            * Postmortems (retrospective)
+            * Code and design reviews
+            * All Hands (TGIF, Teatime)
+            * Pair programming
+            * Deploying
+            * Bugfixing
+                * Which bugs to fix and when
+            * Firefighting
+                * Situation control while firefighting
+    * The bottom line
+        * Milestones (vs features vs goals)
+            * Weekly, quarterly
+        * Weekly method:
+            * Predict
+            * Progress
+            * Proclaim
+            * Postmortem
+            * (Plus the 3 Ps)
+* Managing the team
+    * Without authority
+        * Buy-in, persuasion
+    * Setting team tone
+        * Reminding team of vision day-to-day
+        * How to measure buy in to vision
+        * Assessing a team’s skill
+    * Interpersonal dynamics
+        * Reflective listening
+        * When to 1:1, how to be effective
+        * Conflict resolution and mediation
+        * Sensing who likes what
+    * Verbal vs written communication
 
 Crit (30m):
 
-* Instructors facilitate a post-mortem of two teams, reviewing:
-    * The current goals given the product roadmap
-    * The active development plan (as seen in Trello or another tool)
-    * The team’s development process—how they are tracking and discussing performance
-    * Any roadblocks or remaining unknowns
+* Instructors guide a student team, via leading questions, through the process of prioritizing features (continuing from last session) and setting semester milestones
 
 Exercise (60m):
 
-* Teams pair up to facilitate a post-mortem of each other, 30m per team
+* Teams develop their product roadmaps and set semester milestones using the process demonstrated in the crit above
 
 Homework:
 
-* Identify a few ways to improve your team’s productivity and write about it in your weekly blog
+* Teams complete their product roadmaps, set semester milestones, and integrate them into their pitches and decks
+* Write your weekly blog post
 
 Readings:
 
 * [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
 * [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
-* TBD
 
 ### Session 6: Product + Data
 
