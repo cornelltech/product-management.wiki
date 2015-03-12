@@ -246,7 +246,7 @@ Prework:
 
 Discussion (30m):
 
-* Developing the product
+* Lecture on product development
     * Given a set of prioritized features... (from last session)
         * Time estimation and scheduling
         * Traction control (setting speed, responding to slippery conditions and roadblocks)
@@ -280,19 +280,6 @@ Discussion (30m):
             * Proclaim
             * Postmortem
             * (Plus the 3 Ps)
-* Managing the team
-    * Without authority
-        * Buy-in, persuasion
-    * Setting team tone
-        * Reminding team of vision day-to-day
-        * How to measure buy in to vision
-        * Assessing a team’s skill
-    * Interpersonal dynamics
-        * Reflective listening
-        * When to 1:1, how to be effective
-        * Conflict resolution and mediation
-        * Sensing who likes what
-    * Verbal vs written communication
 
 Crit (30m):
 
