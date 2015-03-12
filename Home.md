@@ -277,8 +277,8 @@ Discussion (30m):
         * Weekly method:
             * Predict
             * Progress
-            * Proclaim
             * Postmortem
+            * Proclaim
             * (Plus the 3 Ps)
 
 Crit (30m):
