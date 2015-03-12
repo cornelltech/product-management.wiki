@@ -276,7 +276,7 @@ Discussion (30m):
         * Milestones (vs features vs goals)
             * Weekly, quarterly
         * Weekly method:
-            * Predict
+            * Plan
             * Progress
             * Postmortem
             * Proclaim
