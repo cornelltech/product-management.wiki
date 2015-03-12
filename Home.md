@@ -272,6 +272,7 @@ Discussion (30m):
             * Firefighting
                 * Situation control while firefighting
     * The bottom line
+        * Don’t be dogmatic
         * Milestones (vs features vs goals)
             * Weekly, quarterly
         * Weekly method:
