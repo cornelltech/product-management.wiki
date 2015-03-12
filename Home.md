@@ -283,7 +283,7 @@ Discussion (30m):
 
 Crit (30m):
 
-* Instructors guide a student team, via leading questions, through the process of prioritizing features (continuing from last session) and setting semester milestones
+* Instructors guide a student team, via leading questions, through the process of setting semester milestones
 
 Exercise (60m):
 
