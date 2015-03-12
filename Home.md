@@ -176,11 +176,11 @@ Readings:
 * [The Five Most Common Design Mistakes](https://medium.com/the-year-of-the-looking-glass/the-5-most-common-mistakes-in-design-52816ab77b3d) - Julie Zhou
 * [#13 Fake It Til You Make It](http://gimletmedia.com/episode/13-fake-it-til-you-make-it/) - StartUp podcast
 
-### Session 4: Product + Development
+### Session 4: Product + Prioritization
 
 Learning objectives:
 
-* Students learn about product development and create roadmaps for their products
+* Students learn how to prioritize features and create roadmaps for their products
 
 Prework:
 
@@ -233,7 +233,7 @@ Readings:
 * ["Shipping beats perfection" explained](http://bjk5.com/post/60760280107/shipping-beats-perfection-explained) - Ben Kamens
 * [Product Strategy Means Saying No](http://blog.intercom.io/product-strategy-means-saying-no/) - Des Traynor
 
-### Session 5: Product + Productivity
+### Session 5: Product + Progress
 
 Learning objectives:
 
