@@ -238,7 +238,7 @@ Readings:
 
 Learning objectives:
 
-* Students learn how to make consistent forward progress developing their products
+* Students learn how to make consistent forward progress developing their products and set semester milestones
 
 Prework:
 
