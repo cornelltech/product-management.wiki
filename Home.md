@@ -354,7 +354,11 @@ Homework:
 
 Readings:
 
-* TBD
+* [Funnel Optimization 101](http://500.co/get-more-conversions-now-funnel-optimization-101) - 500 Startups
+* [Usability Testing Hints, Tips and Guidelines](http://www.uxforthemasses.com/usability-testing/) - Neil Turner
+* [Net Promotor](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
+* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
+* [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
 
 ### Session 7: Product + The World
 
