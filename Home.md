@@ -309,47 +309,53 @@ Learning objectives:
 
 Prework:
 
-* At this point in the semester, teams should be able to articulate a product strategy that include how they will know when their product finds product-market fit (i.e., traction)
+* At this point in the semester, teams should be able to articulate a product strategy and a product roadmap that includes milestones
 
-Discussion (20m):
+Guest speaker:
 
-* Lecture on data
-    * Data is everywhere
-        * Internal Team
-        * External Users
-        * Competitors
-    * Qualitative data
-        * User research
-        * Usability testing
-        * Diaries
-        * Log analysis
-    * Quantitative data
-        * Surveys
-        * Instrumentation
-        * System performance
-        * KPIs
-        * User conversion and user funnels
-        * Adoption
-        * Dashboards
-            * Live dashboards vs email reports
-        * Data visualization
-        * A/B testing (myths, facts, controversies)
-    * Causation vs correlation
-    * Ways to collect data before launch (subversive launch)
-        * Sign-up forms, waitlists
+* Jason Davis, co-founder at Radio and former Director of Search and Data at Etsy
+
+Discussion (30m):
+
+* The data behind your product (10m)
+    * Behavioral data: who clicked/interacted with what?
+        * Page-view/session level data, event-level data (mobile, who-clicked-what), funnels
+    * Acquisition data: how did people discover your product and under what context?
+        * Paid acquisition (Adwords, etc.), word of mouth, search, organic referrals, press
+    * Retention/re-acquisition data: what communication channels are effective for re-engaging existing customers?
+        * Open/click rates for email, SMS, mobile push notifications, retargeted ads, etc.
+    * Research: ways of measuring your product independent of launch/users
+        * User testing, surveys, net promoter score
+    * System / operational level data
+        * Page response times, pipeline latency metrics (search indexing latency, etc.)
+* KPIs and “failing fast” (plus “vanity/feel good” metrics) (10m)
+    * If [lots of people love my product] then X
+        * X: lots of people visit my site (weak statement)
+        * X: lots of people visit my site and spend lots of time reading content (stronger)
+    * A good KPI should correlate strongly with product success
+    * What does it mean to fail? How can you measure it?
+        * You can’t have lots of engaged users if you only have a handful of users in aggregate
+* Socializing data (3m)
+    * Dashboards: automated, visible, less is more
+    * Reports: one-off, deep dive
+* Exercise overview (3m)
+    * Design a dashboard for your product
+        * What are your KPIs?
+        * How to best visualize them? (raw numbers are fine)
+        * What’s an appropriate reporting granularity (real-time, daily, weekly, monthly?)
+        * How will you instrument your product to measure these KPIs?
 
 Crit (30m):
 
 * Instructors guide a student team, via leading questions, through the process of creating a product dashboard
 
-Exercise (70m):
+Exercise (60m):
 
 * Teams develop their product dashboards using the process demonstrated in the crit above
 
 Homework:
 
 * Create a medium-fi product dashboard and add to appendix of deck
-* Execute some form of offline data collection (e.g., a survey) and incorporate findings into deck
 * Write your weekly blog post
 
 Readings:
