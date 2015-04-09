@@ -313,7 +313,7 @@ Prework:
 
 Guest speaker:
 
-* Jason Davis, co-founder at Radio and former Director of Search and Data at Etsy
+* Jason Davis, co-founder at Radico and former Director of Search and Data at Etsy
 
 Discussion (30m):
 
