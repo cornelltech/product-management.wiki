@@ -366,55 +366,38 @@ Readings:
 * [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
 * [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
 
-### Session 7: Product + The World
+### Session 7: Product + Product Managers
 
 Learning objectives:
 
-* Students learn about the complexities of launched products and create a pre-launch checklist
+* Students test their understanding of product management against practicing PMs
 
 Prework:
 
-* At this point in the semester, teams are beginning to think about the go-to-market strategy for their product (and in some cases, the life of their startup project after graduation)
-* Teams should bring their system diagrams they created as homework for Session 2.
+* None
 
-Discussion (10m):
+Guests:
 
-* Lecture on launching products
-    * The pre-launch checklist
-        * Warranty and liability
-            * TOS
-        * Intellectual property
-            * Patents
-            * Trade secrets
-            * Open source
-        * Consumer ethics
-            * Privacy
-            * Transparency and accessibility of data
-        * Security
-        * Compliance 
-            * Money transfer and handling
-            * Due diligence on users
-            * HIPPA
-        * User Support and customer service
-        * Community management and advocacy
-        * How to work with your legal team
-        * Reading contracts from a PM point of view
-        * Public relations and product marketing
-        * Business development
+* Dorian Dorgan, PM at YouNow
+* Frank Harris, Head of Product at Cover
+* Camilla Velasquez, Head of Product at Justworks, former Director of Product at Etsy
 
-Crit (50m):
+Exercise (20m):
 
-* Instructors guide two student teams, via leading questions, through the process of creating pre-launch checklists for their products
+* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product
 
-Exercise (60m):
+Discussion (40m):
 
-* Teams pair up to help each other create pre-launch checklists, 30m per team
+* Instructor-moderated discussion with guest PMs
+
+Crit (30m):
+
+* Students share the learning examples they prepared with guest PMs and discuss
 
 Homework:
 
-* Add your pre-launch checklist to the appendix of your deck
-* Write your weekly blog post
+* None
 
-Readings:
+Readings
 
-* TBD
+* None
