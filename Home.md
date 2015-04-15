@@ -378,7 +378,7 @@ Prework:
 
 Guests:
 
-* Dorian Dorgan, PM at YouNow
+* Dorian Dargan, PM at YouNow
 * Frank Harris, Head of Product at Cover
 * Camilla Velasquez, Head of Product at Justworks, former Director of Product at Etsy
 
