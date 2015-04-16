@@ -396,7 +396,8 @@ Crit (30m):
 
 Homework:
 
-* None
+* Write up the learning example as your final blog post
+* Email instructors a final account of the homework from this course (which can be represented in your blog, your deck, etc.)
 
 Readings
 
