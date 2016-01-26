@@ -187,7 +187,6 @@ Discussion (45m):
         * Speed vs timing
         * Bottom Line: **Plan, Progress, Postmortem, Proclaim, (Plus the 3 Ps)**
     * Review the default development process for this semester:
-
         * Do one week sprints: Tues-Mon
         * Plan each sprint as a team on Tuesday after Startup Studio while class and crit are fresh in your minds. 
             * Define a goal/narrative for each sprint.  
