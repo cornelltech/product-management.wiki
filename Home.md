@@ -4,227 +4,220 @@
 
 Learning objectives:
 
-* Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies
+* Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Prework:
-
-* Come to class with your Startup Studio team and a hypothesis about your product
-
-Discussion (30m):
+Lecture (45m):
 
 * Preview of the entire course
-    * This is a studio-style, active course
-    * Teams will start end-to-end PMing immediately on their startup projects
-    * Teams will blog their progress
 * Introduction to product management
-    * What is a PM? (hint: it’s not a Project Manager)
+    * Six phases of a big project (and how to counter)
+    * 4 D’s of PM 
+    * What is a PM? (hint: it’s not a Project Manager: line vs dot)
     * The Product part vs the Management part
     * What does a PM do and not do
     * Heads up vs heads down
-* Lecture on directionality
-    * [Illustration](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fthe-year-of-the-looking-glass%2Fjunior-designers-vs-senior-designers-fbe483d3b51e&sa=D&sntz=1&usg=AFQjCNHwRz8ZKraslMbzcaFb5Q7M5bBASA) that this is not a linear process!
+* Directionality
+    * [Illustration](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e) that this is not a linear process
     * @goldman’s fog metaphor
     * Xeno’s paradox
-    * Scaffolding
+    * long-term vs short-term (greg thinking about this)
+* Developing a meaningful and impactful product strategy
+    * Review basic product strategy
+        * Wedges
+        * Value Proposition
+        * System Diagram
+    * Long vs. Short Term Strategy
+        * Product strategy (vision + goals) vs product roadmap (features + mvp)
+        * MVP vs NCP
+    * Modeling for high impact
+        * Why high impact is where startups live
+        * Audience 
+            * 1/9/90 rule
+            * How it changes as your startup changes
+            * Early Adopters 
+        * Scaffolding your product model
+        * Applying to your basic strategy
+        * Semester Goals
 * Q&A
 
-Crit (30m):
+Studio (60m):
 
-* Instructors guide a student team, via leading questions, through a process to develop their product strategy, including:
-    * Product narrative (or thesis)
-    * Goals and non-goals, strategic goals vs quantitative-key-result goals (using stickies)
-    * Feature ideation, must-haves and nice-to-haves (linked to goals)
-    * Assumptions and doubts (linked to all the above)
-
-Exercise (60m):
-
-* Teams develop their product strategies using the process demonstrated in the crit above
-
-Homework:
-
-* Teams should complete their product strategies and gather data to address any assumptions and unknowns they identified
-* Write your weekly blog post
+* Grab your whiteboard and start creating your System Diagram (30m)
+* Present your System Diagram to two other teams (30m)
+    * Does it make sense? Is it clear? Are there things missing?
 
 Readings:
 
-* [A Product Manager’s Job](https://medium.com/@joshelman/a-product-managers-job-63c09a43d0ec) - Josh Elman
-* [The DNA of Product Management](https://www.linkedin.com/pulse/20121102003945-7298-the-dna-of-product-management) - Hunter Walk
-* [What is Product Management](http://www.sachinrekhi.com/blog/2013/01/28/what-is-product-management) - Sachin Rekhi
-* [Get One Thing Right](https://medium.com/@dunn/get-one-thing-right-89390244c553) - Andy Dunn
-
-### Session 2: Product + Strategy
-
-Learning objectives:
-
-* Students learn about system diagrams and continue to develop their product strategies with greater insight
-
-Prework:
-
-* Come to class prepared to give a 2m verbal pitch about your product—every student on the team should be able to give the pitch
-
-Exercise (20m):
-
-* Every individual on the team gives a 2m verbal pitch to a random student not on their team. After the pitch the listening students explains in their own words a description of the product, why it matters, and what questions they have. Repeat this process with two more random students for a total of three pitch sessions
-
-Discussion (20m):
-
-* Students volunteer insights from the exercise (5m)
-* Lecture on system diagrams and strategic questions (15m)
-    * System diagram for a search engine
-    * Directionality
-        * Wedges
-        * Value propositions
-        * Exploratory field research
-        * Product strategy (vision + goals) vs product roadmap (features + mvp)
-        * Feature-complete vs narrative-complete
-        * Testing product-market fit
-
-Crit (20m):
-
-* Instructors guide a student team, via leading questions, through the creation of their system diagram, which prompts strategic questions
-
-Exercise (60m):
-
-* Teams develop their system diagrams and strategic questions using the process demonstrated in the crit above
+* [Evolution of the Product Manager](https://queue.acm.org/detail.cfm?id=2683579) - Ellen Chisa
+* [The New Tech CEO Archetype](http://avc.com/2015/08/the-new-tech-ceo-archetype) - Fred Wilson
+* [The Five Traps of High-Stakes Decision Making](https://hbr.org/2013/11/the-five-traps-of-high-stakes-decision-making) - Michael C. Mankins
+* [The Art of Waiting](https://medium.com/hackerpreneur-magazine/the-art-of-waiting-6ebb3ebae144) - Ajay Rajani
+* [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
+* [What does this man have to do with your app?](https://medium.com/@Borthwick/what-does-this-man-have-to-do-with-your-app-f4e124433ab1) - John Borthwick
 
 Homework:
 
-* Teams should complete their system diagrams and strategic questions, gather data or develop insights to address their strategic questions, and update their pitch and deck accordingly
-* Write your weekly blog post
+* Iterate your **Narrative**
+* Set your team **Goals**
+* Create the initial version **System Diagram**, and **Wedge**
+* Think about and describe your **Initial Audience **in a paragraph or two
+* Think about and list out possible **KPIs** you should measure for your startup
+* Read this week’s readings and the readings for the next class
+
+### Session 2: Product + Data
+
+Learning Objectives:
+
+* Students learn how to effectively leverage data during the product development process
+
+Lecture (45m):
+
+* Raw data & measurement 
+    * Types of Data available and how to leverage them
+* Inferring causal relationships
+    * Segments, Cohorts
+* Improving, optimizing, and socializing 
+    * Experiments, Funnels, Dashboards
+
+Studio (60m):
+
+* Create the initial version of your Dashboard (30m)
+* Review your Dashboard with two other teams (30m)
+    * What story does the dashboard tell?
+    * Is there a KPI that just HAS to be there?
+    * What KPIs seem redundant or nonessential or off-narrative?
+    * Should anything be segmented?
 
 Readings:
 
-* [What I Learned Building Medium (So Far)](https://medium.com/@ev/what-i-learned-building-medium-so-far-4191574378) - Evan Williams
-* [The Messy Minds of Creative People](http://blogs.scientificamerican.com/beautiful-minds/2014/12/24/the-messy-minds-of-creative-people/) - Scott Barry Kaufman
-* [Reverse Network Effects: Why Today’s Social Networks Can Fail As They Grow Larger](http://www.wired.com/2014/03/reverse-network-effects-todays-social-networks-can-fail-grow-larger/) - Sangeet Paul Choudary
-* [Emergence](http://www.radiolab.org/story/91500-emergence/) - Radiolab podcast
+* [Product + Data, 101](http://drjasondavis.com/blog/2015/4/9/product-data-and-your-startup) - Jason Davis
+* [The Experiment Experiment](http://www.npr.org/sections/money/2016/01/15/463237871/episode-677-the-experiment-experiment) - Planet Money (podcast)
+* [Funnel Optimization 101](http://500.co/get-more-conversions-now-funnel-optimization-101) - 500 Startups
+* [Usability Testing Hints, Tips and Guidelines](http://www.uxforthemasses.com/usability-testing/) - Neil Turner
+* [Net Promoter](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
+* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
+* [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
+
+Homework:
+
+* Complete the initial version of your **Dashboard**
+* Execute a *complete* design sprint around your product narrative, including **Unpack**, **Sketch**, and **Pretotype** artifacts—they will probably be wrong, but will generate lots of insights and questions
+* List your favorite apps and make sure they are downloaded on your device for next class
+* Read the readings for the next class
 
 ### Session 3: Product + Design
 
 Learning objectives:
 
-* Students learn about product design and begin to develop end-to-end prototypes of their products
+* Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Prework:
+Lecture (45m):
 
-* Come to class with an idea of what the first version of your product should be
-* Read and internalize the Product Design Sprint process, we will be doing a version of it in class under intense time pressure: [The Product Design Sprint](http://www.gv.com/lib/the-product-design-sprint-a-five-day-recipe-for-startups) - Google Ventures / Jake Knapp
+* A PM’s approach to design
+    * Completeness: What are the loops?
+    * Focus: Where is the call to action?
+    * Simplicity: The best design is no design
+    * Scalability: How to leverage design frameworks and style guides
+    * Flexibility: Leaving space for variation and iteration
+    * Speed: Why speed and responsiveness matters
+* A PM’s Relationship with Designers
+    * Understanding your skills and your designer's skills
+        * Differentiation between: Interaction Design, Visual Design, Graphic Design, Illustration
+        * What to leverage, How and When
+    * Arming your designers with knowledge early on (and not arming them with your opinions after execution)
+        * The risk of placing design in a waterfall
+    * How to provide feedback
+        * Criticism vs Feedback
+        * Providing facts vs opinions
+        * Creating a problem to solve vs dictating opinions
 
-Discussion (30m):
+Studio (60m):
 
-* "You are all on teams with no designer, that’s a big problem" 
-* Lecture on product design and development toolbox—creating a design culture within the entire organization
-    * Diagramming
-    * Storyboarding
-    * Story-mapping
-    * Wireframing
-    * Prototyping
-        * lo-fi, med-fi, and hi-fi
-        * narrative-complete prototypes
-    * Iterating
-    * Sharing
-    * Problem solving
-* Lecture on design quality
-    * Actionable design
-        * Needs and actors
-        * Flow
-            * Entrances and exits
-            * No dead-ends, closed loops
-        * Call-to-action
-    * Simplicity in design
-        * Remove friction
-        * No design is the best design
-    * User-centered design
-        * Smile test (delighting users)
-        * User feedback
-
-Crit (30m):
-* Instructors guide a student team, via leading questions, through a process to develop their product design: 
-    * Determine core user story: what story proves the narrative (10m)
-        * How Might We: look back at system diagram and choose actors to engage
-    * Sketch out flow of user story with stickies (20m)
-        * Choose key flow of user story (1–2 steps)
-
-Exercise (1h 15m):
-* Teams design their product using the process demonstrated in the crit above:
-    * Determine core user story: what story proves the narrative (10m)
-        * How Might We: look back at system diagram and choose actors to engage
-    * Sketch out flow of user story with stickies (20m)
-        * Choose key flow of user story (1–2 steps)
-* Fast sketch your flow (45m)
-    * INDIVIDUALLY: Create a Mind Map (10m), sketching ideas freeform
-    * INDIVIDUALLY: Crazy 8 with stickies (5m)
-    * COOPERATIVELY: Sketch a flow storyboard (15m)
-    * Pause and look at your collective designs, write notes (8m)
-        * Does the flow make sense (i.e., does it “compile”)?
-        * Where do users enter and exit?
-        * Where are the calls-to-action?
-        * Where can friction be removed?
-        * What do users experience/feel at each step?
-
-Homework:
-* Share and critique your flow storyboard with another team
-* Try the fast sketch process on another part of your product narrative
-* Think about how you can user test the prototype
-* Heading into the Studio Sprint, create a medium-fi prototype based on your storyboard, and update your pitch and deck with your latest insights and open issues. 
-* Write your weekly blog post
+* Deconstruct an app (30m)
+    * What are the core loops?
+    * What are they key calls to action?
+    * What are the repeatable elements?
+    * What can be optimized (or what friction can be removed)?
+        * How would you give feedback to a designer on this?
+* Share and discuss your deconstruction with 2 other people (30m)
 
 Readings:
 
-* [The Product Design Sprint](http://www.gv.com/lib/the-product-design-sprint-a-five-day-recipe-for-startups) - Google Ventures / Jake Knapp
-* [The Design of Everyday Things](http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/) - Don Norman
-* [The Five Most Common Design Mistakes](https://medium.com/the-year-of-the-looking-glass/the-5-most-common-mistakes-in-design-52816ab77b3d) - Julie Zhou
-* [#13 Fake It Til You Make It](http://gimletmedia.com/episode/13-fake-it-til-you-make-it/) - StartUp podcast
-
-### Session 4: Product + Priorities
-
-Learning objectives:
-
-* Students learn how to prioritize features and create roadmaps for their products
-
-Prework:
-
-* Come to class with your product strategy
-
-Discussion (20m):
-
-* Product development vs software development
-* Lecture on how to roadmap products
-    * Goals vs features
-    * Impact map: impact vs complexity quadrant (coded against goals)
-    * Stack ranking (prioritizing) features (given goals, impact, and complexity)
-    * Managing the process
-        * Breaking down big features
-            * Using point systems
-        * Making feature simpler (less scope, less scale)
-        * Calling out big or risky features and reassesing before any work is done
-        * Avoiding rat-holing
-        * Avoiding launch exposure and brittleness
-        * Tracking open issues
-        * Leading by building consensus (through transparent decision making)
-        * Feature creep
-    * Defining launches
-        * Identifying audiences
-        * Identifying the feature set to launch (the “MVP”) for the target audience
-            * Feature-complete vs narrative complete
-        * Product quality for the target audience
-
-Crit (20m):
-
-* Instructors guide a student team, via leading questions, through the process of creating an impact map and prioritizing features
-
-Panel (20m):
-
-* Q&A with Google APMs
-
-Exercise (60m):
-
-* Teams develop their product roadmaps using the process demonstrated in the crit above
+* [What Designers can Learn from Product Managers](https://medium.com/@joulee/what-designers-can-learn-from-pms-3aa285f511bc#.ymruetf4e) - Julie Zhuo
+* [Four Things Working at Facebook Has Taught Me About Design Critique](https://medium.com/facebook-design/critique-is-an-important-part-of-any-design-process-whether-you-work-as-part-of-a-team-or-solo-ef3dcb299ce3#.j5c3x0x82) - Tanner Christensen
+* [Hypothetical Futures & Product Design](http://blog.capwatkins.com/hypothetical-futures-product-design) - Cap Watkins
+* [4 Invisible User Experiences you Never Knew About](https://medium.com/hackerpreneur-magazine/4-invisible-user-experiences-you-d13cc9c3c7ab#.co640r5j6) - Michael Wong (skip to section on Uber)
+* [Four Questions Towards Understanding User Adoption of Your Product](https://medium.com/@joshelman/four-questions-to-understanding-adoption-8fc499910e8a) - Josh Elman 
 
 Homework:
 
-* Teams complete their product roadmaps and integrate them into their pitches and decks
-* Write your weekly blog post
+* Iterate your Sketch
+* Read the readings for the next class
+
+### Session 4: Product + Development Part I: A New Code
+
+Learning objectives:
+
+* Students learn how to prioritize features, create product roadmaps, and make consistent forward progress developing their new products
+
+Discussion (45m):
+
+* Product development vs software development
+* Review product roadmaps and prioritization (15m)
+    * Goals vs features
+    * Following an impact map
+    * Prioritization strategies
+    * Sizing Strategy: The Snake vs. The Fox
+    * Thinking through features
+* Software development (30m)
+    * Methodologies: Dive into how encompass multiple attributes
+        * Sequencing
+        * Documentation
+        * Estimation
+        * Tooling
+        * Operations
+        * Quality control
+        * Deployment
+        * **End Result: Don’t be dogmatic!!**
+    * Fundamentals: Dive into the core product development loop, given a product roadmap/features:
+        * Translating features to tasks
+        * Traction control (setting speed, responding to slippery conditions and roadblocks)
+        * Pace, cadence, rhythm, momentum
+        * Build the right thing vs build the thing right
+        * Speed vs timing
+        * Bottom Line: **Plan, Progress, Postmortem, Proclaim, (Plus the 3 Ps)**
+    * Review the default development process for this semester:
+
+        * Do one week sprints: Tues-Mon
+        * Plan each sprint as a team on Tuesday after Startup Studio while class and crit are fresh in your minds. 
+            * Define a goal/narrative for each sprint.  
+            * Estimate the work you plan to do during this sprint.
+        * Have end-of-sprint review Monday each week. 
+            * Pencils down.  
+            * You will review what was done (demo it) and reflect on how the week went, what improvements could be made (mini-retrospective).  
+            * You should always have meaningful progress to share for Startup Studio (save the artifacts).
+            * Send out your status report
+        * Have "daily" standups
+            * Determine the days of week you will update each other.  Keep this fixed
+            * Meet virtually (hangouts, slack) or in person and do a standup
+                * what you did/didn’t do
+                * what’s next
+                * what’s blocking you/where you need help</td>
+
+Studio (60m):
+
+* Teams agree (in writing) on a development process for the semester and begin to develop their product roadmaps
+
+Homework:
+
+* Diagram your **Impact Map**
+* Create an initial version of your product **Roadmap**
+* Think about your **NCP** and highlight it in your Roadmap
+* Create a **Stack Ranking **of features for your NCP +1 (the plus one, or two, or three, is enough to indicate directionality)
+* Draft and agree on a **Development Process** you will use this semester
+* Create a **Progress** **Board** to track your weekly feature/task development progress (and start including snapshots of this board in your weekly status report)
+* Determine 1–2 weeks of user stories and add to your progress board
+* Read the readings for the next class
 
 Readings:
 
@@ -233,138 +226,123 @@ Readings:
 * [Babe Ruth and Feature Lists](https://medium.com/bringing-the-donuts/babe-ruth-and-feature-lists-1818bb8c6ca8) - Ken Norton
 * ["Shipping beats perfection" explained](http://bjk5.com/post/60760280107/shipping-beats-perfection-explained) - Ben Kamens
 * [Product Strategy Means Saying No](http://blog.intercom.io/product-strategy-means-saying-no/) - Des Traynor
-
-### Session 5: Product + Progress
-
-Learning objectives:
-
-* Students learn how to make consistent forward progress developing their products and set semester milestones
-
-Prework:
-
-* At this point in the semester, teams should have started building their products
-
-Discussion (30m):
-
-* Lecture on product development
-    * Given a set of prioritized features... (from last session)
-        * Time estimation and scheduling
-        * Traction control (setting speed, responding to slippery conditions and roadblocks)
-        * Pace, cadence, rhythm, momentum
-        * Tradeoffs:
-            * Build the right thing vs build the thing right
-            * Speed vs timing
-    * Methodologies
-        * There are many:
-            * Agile vs waterfall vs evolutionary
-            * PRDs (or not)
-            * Point systems
-            * Project management and tracking
-                * How detailed to get
-            * Team meetings and standups
-            * Postmortems (retrospective)
-            * Code and design reviews
-            * All Hands (TGIF, Teatime)
-            * Pair programming
-            * Deploying
-            * Bugfixing
-                * Which bugs to fix and when
-            * Firefighting
-                * Situation control while firefighting
-    * The bottom line
-        * Don’t be dogmatic
-        * Milestones (vs features vs goals)
-            * Weekly, quarterly
-        * Weekly method:
-            * Plan
-            * Progress
-            * Postmortem
-            * Proclaim
-            * (Plus the 3 Ps)
-
-Crit (30m):
-
-* Instructors guide a student team, via leading questions, through the process of setting semester milestones
-
-Exercise (60m):
-
-* Teams develop their product roadmaps and set semester milestones using the process demonstrated in the crit above
-
-Homework:
-
-* Teams complete their product roadmaps, set semester milestones, and integrate them into their pitches and decks
-* Write your weekly blog post
-
-Readings:
-
-* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
 * [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
+* [Agility Follows an S-Curve](https://medium.com/@sandofsky/agility-follows-an-s-curve-9c9f48610bd1#.t0iwqxpba) - Ben Sandofsky
 
-### Session 6: Product + Data
+### Session 5: Product + Development II: The Code Strikes Back
 
 Learning objectives:
 
-* Students learn about product data and instrumentation and start to create a product dashboard
+* Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Prework:
+Lecture (45m):
 
-* At this point in the semester, teams should be able to articulate a product strategy and a product roadmap that includes milestones
+* Managing the process (20m)
+    * Missing milestones
+        * Bad estimation
+        * Ratholes
+        * Build the right thing vs build the thing right
+        * Individual vs systemic issues
+        * How to get back on track—or change track
+    * Firefighting
+        * Critical bugs
+        * Traffic spikes
+        * Exceptional use cases
+        * Situation control while firefighting
+* Managing the team (25m)
+    * Without authority
+        * Leading by building consensus
+            * Transparent decision making
+            * Buy-in and persuasion
+            * Mutual goal-setting
+    * Setting team tone
+        * Reminding team of vision and strategy day-to-day (the "why")
+        * How to measure buy-in to vision
+    * Interpersonal dynamics
+        * Reflective listening
+        * When to 1:1, how to be effective
+        * Conflict resolution and mediation
+    * Verbal vs written communication
+        * Good news vs bad news
+* Post mortems / retros
+    * How to run!
 
-Guest speaker:
+Studio (60m):
 
-* Jason Davis, co-founder at Radico and former Director of Search and Data at Etsy
-
-Discussion (30m):
-
-* The data behind your product (10m)
-    * Behavioral data: who clicked/interacted with what?
-        * Page-view/session level data, event-level data (mobile, who-clicked-what), funnels
-    * Acquisition data: how did people discover your product and under what context?
-        * Paid acquisition (Adwords, etc.), word of mouth, search, organic referrals, press
-    * Retention/re-acquisition data: what communication channels are effective for re-engaging existing customers?
-        * Open/click rates for email, SMS, mobile push notifications, retargeted ads, etc.
-    * Research: ways of measuring your product independent of launch/users
-        * User testing, surveys, net promoter score
-    * System / operational level data
-        * Page response times, pipeline latency metrics (search indexing latency, etc.)
-* KPIs and “failing fast” (plus “vanity/feel good” metrics) (10m)
-    * If [lots of people love my product] then X
-        * X: lots of people visit my site (weak statement)
-        * X: lots of people visit my site and spend lots of time reading content (stronger)
-    * A good KPI should correlate strongly with product success
-    * What does it mean to fail? How can you measure it?
-        * You can’t have lots of engaged users if you only have a handful of users in aggregate
-* Socializing data (3m)
-    * Dashboards: automated, visible, less is more
-    * Reports: one-off, deep dive
-* Exercise overview (3m)
-    * Design a dashboard for your product
-        * What are your KPIs?
-        * How to best visualize them? (raw numbers are fine)
-        * What’s an appropriate reporting granularity (real-time, daily, weekly, monthly?)
-        * How will you instrument your product to measure these KPIs?
-
-Crit (30m):
-
-* Instructors guide a student team, via leading questions, through the process of creating a product dashboard
-
-Exercise (60m):
-
-* Teams develop their product dashboards using the process demonstrated in the crit above
-
-Homework:
-
-* Create a medium-fi product dashboard and add to appendix of deck
-* Write your weekly blog post
+* Run a post-mortem on your last few weeks of development. The output should be a checklist of agreed-upon action items by which to improve your development process.
 
 Readings:
 
-* [Funnel Optimization 101](http://500.co/get-more-conversions-now-funnel-optimization-101) - 500 Startups
-* [Usability Testing Hints, Tips and Guidelines](http://www.uxforthemasses.com/usability-testing/) - Neil Turner
-* [Net Promotor](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
-* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
-* [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
+* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw (**read it twice!**)
+* [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
+* [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
+* [On product vision drift](http://tilde.club/~goldman/index.html#10-12-14) - Jason Goldman
+* [Dis-Org Chart](https://soundcloud.com/hearstartup/20-disorg-chart) - Startup Podcast (podcast)
+
+Homework:
+
+* Complete your checklist from your post-mortem
+* Review and update your Stack Ranking, assessing risks and identifying items that can still be broken down.
+* Re-evaluate your NCP line and describe if and why it changed in your weekly status report
+* Read the readings for the next class
+
+### Session 6: Product + Decisions
+
+Learning Objectives:
+
+* Students learn how to approach key decisions that face them when launching a product to an audience under time constraints
+
+Lecture (45m):
+
+* Drawing Launch lines
+    * Removing feature creep
+    * Differentiating between milestones vs launches
+    * Refining the feature set to launch with, given a target audience
+        * Feature-complete vs narrative complete
+    * Managing product quality for the target audience
+* Product quality
+    * Software quality vs product quality
+    * Technical debt management
+        * When to repay debt—or not
+    * Testing
+    * QA
+* Bugfixing
+    * Measuring Severity
+        * Which bugs to fix, and when
+    * Assigning the right team member to fix a bug
+    * Tracking
+* Rollout Strategies
+    * Targeting audiences
+    * Identifying pain points in scaling
+    * % Rollout vs Experiments
+    * Apps vs the rest of your system
+    * Audience awareness
+* Incorporating Learnings and iterating
+    * Data
+    * Customer/App Store Feedback
+    * Bug Reports
+    * Crashes
+
+Studio (60m):
+
+* Revisit your NCP (30m)
+    * Review your NCP release line
+    * Define a rollout strategy to your initial audience
+    * Identify any additional tasks it will take to rollout your NCP
+    * Review remaining tasks and identify any additional risks to rollout your NCP
+* Critique two other teams’ plans (30m)
+    * Does the team have remaining tasks broken down well?
+    * Are there risks still uncovered? Keep asking why
+
+Readings:
+
+* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrisson
+* [The 30 Best Pieces of Advice for Entrepreneurs in 2015](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2015/) - First Round Review
+
+Homework:
+
+* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product.
 
 ### Session 7: Product + Product Managers
 
@@ -372,33 +350,20 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Prework:
+Studio (30m):
+
+* Everyone one team individually writes down key learnings and takeaways from the course on index cards
+* Teams review key learnings and takeaways with their team
+
+Guest Discussion (90m):
+
+* Students discuss their understand of PM with Guests
+* General Instructor-moderated discussion with guest PMs
+
+Readings:
 
 * None
 
-Guests:
-
-* Dorian Dargan, PM at YouNow
-* Frank Harris, Head of Product at Cover
-* Camilla Velasquez, Head of Product at Justworks, former Director of Product at Etsy
-
-Exercise (20m):
-
-* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product
-
-Discussion (40m):
-
-* Instructor-moderated discussion with guest PMs
-
-Crit (30m):
-
-* Students share the learning examples they prepared with guest PMs and discuss
-
 Homework:
-
-* Write up the learning example as your final blog post
-* Email instructors a final account of the homework from this course (which can be represented in your blog, your deck, etc.)
-
-Readings
 
 * None
