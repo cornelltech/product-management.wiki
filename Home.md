@@ -60,7 +60,7 @@ Homework:
 * Iterate your **Narrative**
 * Set your team **Goals**
 * Create the initial version **System Diagram**, and **Wedge**
-* Think about and describe your **Initial Audience **in a paragraph or two
+* Think about and describe your **Initial Audience** in a paragraph or two
 * Think about and list out possible **KPIs** you should measure for your startup
 * Read this week’s readings and the readings for the next class
 
