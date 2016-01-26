@@ -212,7 +212,7 @@ Homework:
 * Diagram your **Impact Map**
 * Create an initial version of your product **Roadmap**
 * Think about your **NCP** and highlight it in your Roadmap
-* Create a **Stack Ranking **of features for your NCP +1 (the plus one, or two, or three, is enough to indicate directionality)
+* Create a **Stack Ranking** of features for your NCP +1 (the plus one, or two, or three, is enough to indicate directionality)
 * Draft and agree on a **Development Process** you will use this semester
 * Create a **Progress** **Board** to track your weekly feature/task development progress (and start including snapshots of this board in your weekly status report)
 * Determine 1–2 weeks of user stories and add to your progress board
