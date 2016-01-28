@@ -97,6 +97,7 @@ Readings:
 * [Net Promoter](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
 * [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
 * [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
+* [Growth vs Retention](http://avc.com/2015/07/growth-vs-retention/) - Fred Wilson
 
 Homework:
 
@@ -147,7 +148,8 @@ Readings:
 * [Four Things Working at Facebook Has Taught Me About Design Critique](https://medium.com/facebook-design/critique-is-an-important-part-of-any-design-process-whether-you-work-as-part-of-a-team-or-solo-ef3dcb299ce3#.j5c3x0x82) - Tanner Christensen
 * [Hypothetical Futures & Product Design](http://blog.capwatkins.com/hypothetical-futures-product-design) - Cap Watkins
 * [4 Invisible User Experiences you Never Knew About](https://medium.com/hackerpreneur-magazine/4-invisible-user-experiences-you-d13cc9c3c7ab#.co640r5j6) - Michael Wong (skip to section on Uber)
-* [Four Questions Towards Understanding User Adoption of Your Product](https://medium.com/@joshelman/four-questions-to-understanding-adoption-8fc499910e8a) - Josh Elman 
+* [Four Questions Towards Understanding User Adoption of Your Product](https://medium.com/@joshelman/four-questions-to-understanding-adoption-8fc499910e8a) - Josh Elman
+* [The 7-Step-Paul-Rand Logo-Test](https://medium.com/entrepreneur-s-handbook/the-7-step-paul-rand-logo-test-5c7b546af17b#.4ztfhozd4) - Dave Schools
 
 Homework:
 
