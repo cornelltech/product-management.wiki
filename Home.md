@@ -344,6 +344,7 @@ Readings:
 Homework:
 
 * Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product.
+* Read the readings for the next class
 
 ### Session 7: Product + Product Managers
 
@@ -363,7 +364,7 @@ Guest Discussion (90m):
 
 Readings:
 
-* None
+* [Your Life Is Tetris. Stop Playing It Like Chess.](https://medium.com/life-learning/your-life-is-tetris-stop-playing-it-like-chess-4baac6b2750d#.3ssygw3n0) - Tor Bair
 
 Homework:
 
