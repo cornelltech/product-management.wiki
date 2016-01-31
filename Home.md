@@ -307,6 +307,7 @@ Lecture (45m):
     * Software quality vs product quality
     * Technical debt management
         * When to repay debt—or not
+    * Refactoring
     * Testing
     * QA
 * Bugfixing
