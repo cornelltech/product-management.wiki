@@ -279,6 +279,7 @@ Readings:
 * [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
 * [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
 * [On product vision drift](http://tilde.club/~goldman/index.html#10-12-14) - Jason Goldman
+* [Kim Scott’s Framework for Being a Better Boss](https://readthink.com/kim-scott-s-framework-for-being-a-better-boss-6b1a81434ab#.wquqphw96) - Erik Devaney
 * [Dis-Org Chart](https://soundcloud.com/hearstartup/20-disorg-chart) - Startup Podcast (podcast)
 
 Homework:
@@ -339,6 +340,7 @@ Studio (60m):
 Readings:
 
 * [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrisson
+* [Towards an understanding of technical debt](https://medium.com/@kellan/towards-an-understanding-of-technical-debt-ae0f97cc0553#.gnagui3yo) - Kellan Elliott-McCrea
 * [The 30 Best Pieces of Advice for Entrepreneurs in 2015](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2015/) - First Round Review
 
 Homework:
