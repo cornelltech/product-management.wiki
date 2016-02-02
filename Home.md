@@ -34,7 +34,7 @@ Lecture (45m):
             * 1/9/90 rule
             * How it changes as your startup changes
             * Early Adopters 
-        * Scaffolding your product
+        * Scaffolding and stubbing your product
         * Applying to your basic strategy
     * Setting semester Goals
 * Q&A
