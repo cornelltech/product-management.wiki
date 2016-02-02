@@ -57,7 +57,7 @@ Readings:
 Homework:
 
 * Iterate your **Narrative**
-* Set your team **Goals** for the semester
+* Set team and personal **Goals** for the semester
 * Create the initial version **System Diagram**, and **Wedge**
 * Think about and describe your **Initial Audience** in a paragraph or two
 * Think about and list out possible **KPIs** you should measure for your startup
