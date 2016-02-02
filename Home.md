@@ -20,7 +20,7 @@ Lecture (45m):
     * [Illustration](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e) that this is not a linear process
     * @goldman’s fog metaphor
     * Xeno’s paradox
-    * long-term vs short-term (greg thinking about this)
+    * long-term vs short-term
 * Developing a meaningful and impactful product strategy
     * Review basic product strategy
         * Wedges
