@@ -1,6 +1,6 @@
 ## Syllabus
 
-### Session 1: Product + Management
+### Session 1: Product + Management (The Phantom PM)
 
 Learning objectives:
 
@@ -63,7 +63,7 @@ Homework:
 * Think about and list out possible **KPIs** you should measure for your startup
 * Read this week’s readings and the readings for the next class
 
-### Session 2: Product + Data
+### Session 2: Product + Data (Attack of the Data)
 
 Learning Objectives:
 
@@ -105,7 +105,7 @@ Homework:
 * List your favorite apps and make sure they are downloaded on your device for next class
 * Read the readings for the next class
 
-### Session 3: Product + Design
+### Session 3: Product + Design (Revenge of the Users)
 
 Learning objectives:
 
@@ -155,7 +155,7 @@ Homework:
 * Iterate your Sketch
 * Read the readings for the next class
 
-### Session 4: Product + Development Part I: A New Code
+### Session 4: Product + Development Part I (A New Code)
 
 Learning objectives:
 
@@ -230,7 +230,7 @@ Readings:
 * [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
 * [Agility Follows an S-Curve](https://medium.com/@sandofsky/agility-follows-an-s-curve-9c9f48610bd1#.t0iwqxpba) - Ben Sandofsky
 
-### Session 5: Product + Development II: The Code Strikes Back
+### Session 5: Product + Development II (The Code Strikes Back)
 
 Learning objectives:
 
@@ -288,7 +288,7 @@ Homework:
 * Re-evaluate your NCP line and describe if and why it changed in your weekly status report
 * Read the readings for the next class
 
-### Session 6: Product + Decisions
+### Session 6: Product + Development III (Return of the PM)
 
 Learning Objectives:
 
@@ -348,7 +348,7 @@ Homework:
 * Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product.
 * Read the readings for the next class
 
-### Session 7: Product + Product Managers
+### Session 7: Product + Product Managers (The PM Awakens)
 
 Learning objectives:
 
