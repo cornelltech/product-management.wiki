@@ -34,9 +34,9 @@ Lecture (45m):
             * 1/9/90 rule
             * How it changes as your startup changes
             * Early Adopters 
-        * Scaffolding your product model
+        * Scaffolding your product
         * Applying to your basic strategy
-        * Semester Goals
+    * Setting semester Goals
 * Q&A
 
 Studio (60m):
@@ -57,7 +57,7 @@ Readings:
 Homework:
 
 * Iterate your **Narrative**
-* Set your team **Goals**
+* Set your team **Goals** for the semester
 * Create the initial version **System Diagram**, and **Wedge**
 * Think about and describe your **Initial Audience** in a paragraph or two
 * Think about and list out possible **KPIs** you should measure for your startup
