@@ -22,11 +22,11 @@ Lecture (45m):
     * Xeno’s paradox
 * Developing a meaningful and impactful product strategy
     * Review basic product strategy
-        * Wedges
-        * Value Proposition
+        * Narrative
         * System Diagram
-    * Long vs. Short Term Strategy
-        * Product strategy (vision + goals) vs product roadmap (features + mvp)
+        * Wedges
+    * Long vs short-term strategy
+        * Product strategy (vision + goals) vs product roadmap (features + NVP)
         * MVP vs NCP
     * Modeling for high impact
         * Why high impact is where startups live
