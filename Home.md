@@ -25,18 +25,18 @@ Lecture (45m):
         * Narrative
         * System Diagram
         * Wedges
-    * Long vs short-term strategy
-        * Product strategy (vision + goals) vs product roadmap (features + NCP)
-        * MVP vs NCP
+        * NCP
+        * Scaffolding and stubbing your product
     * Modeling for high impact
         * Why high impact is where startups live
         * Audience 
             * 1/9/90 rule
             * How it changes as your startup changes
             * Early Adopters 
-        * Scaffolding and stubbing your product
         * Applying to your basic strategy
-    * Setting semester Goals
+    * Long vs short-term strategy
+        * Product strategy (vision + goals) vs product roadmap (features + NCP)
+        * Setting semester Goals
 * Q&A
 
 Studio (60m):
