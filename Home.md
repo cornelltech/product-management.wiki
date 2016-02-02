@@ -26,7 +26,7 @@ Lecture (45m):
         * System Diagram
         * Wedges
     * Long vs short-term strategy
-        * Product strategy (vision + goals) vs product roadmap (features + NVP)
+        * Product strategy (vision + goals) vs product roadmap (features + NCP)
         * MVP vs NCP
     * Modeling for high impact
         * Why high impact is where startups live
