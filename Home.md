@@ -1,6 +1,6 @@
 ## Syllabus
 
-### Session 1: Product + Management (The Phantom PM)
+### Session 1: Product + Management (The Phantom PM) - [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)
 
 Learning objectives:
 
