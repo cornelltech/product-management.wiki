@@ -1,6 +1,6 @@
 ## Syllabus
 
-### Session 1: Product + Management (The Phantom PM) - [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)
+### Session 1: Product + Management (The Phantom Product) - [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)
 
 Learning objectives:
 
@@ -288,7 +288,7 @@ Homework:
 * Re-evaluate your NCP line and describe if and why it changed in your weekly status report
 * Read the readings for the next class
 
-### Session 6: Product + Development III (Return of the PM)
+### Session 6: Product + Development III (Return of the Product Manager)
 
 Learning Objectives:
 
@@ -348,7 +348,7 @@ Homework:
 * Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product.
 * Read the readings for the next class
 
-### Session 7: Product + Product Managers (The PM Awakens)
+### Session 7: Product + Product Managers (The Product Manager Awakens)
 
 Learning objectives:
 
