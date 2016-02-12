@@ -1,12 +1,12 @@
 ## Syllabus
 
-### Session 1: Product + Management (The Phantom Product) - [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)
+### Session 1: Product + Management (The Phantom Product)
 
 Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture (45m):
+Lecture (45m, [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)):
 
 * Preview of the entire course
 * Introduction to product management
@@ -69,7 +69,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture (45m):
+Lecture (45m, [slides](https://docs.google.com/presentation/d/1AWuAflKmaVgPXoS7cZ3IkA_8Nukw1sMowCaQRoBOs5Y/edit?usp=sharing)):
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
