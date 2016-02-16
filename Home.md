@@ -120,7 +120,7 @@ Lecture (45m):
     * Scalability: How to leverage design frameworks and style guides
     * Flexibility: Leaving space for variation and iteration
     * Speed: Why speed and responsiveness matters
-* A PM’s Relationship with Designers
+* A PM’s relationship with designers
     * Understanding your skills and your designer's skills
         * Differentiation between: Interaction Design, Visual Design, Graphic Design, Illustration
         * What to leverage, how, and when
