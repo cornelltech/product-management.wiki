@@ -123,12 +123,12 @@ Lecture (45m):
 * A PM’s Relationship with Designers
     * Understanding your skills and your designer's skills
         * Differentiation between: Interaction Design, Visual Design, Graphic Design, Illustration
-        * What to leverage, How and When
+        * What to leverage, how, and when
     * Arming your designers with knowledge early on (and not arming them with your opinions after execution)
         * The risk of placing design in a waterfall
     * How to provide feedback
-        * Criticism vs Feedback
-        * Providing facts vs opinions
+        * Criticism vs feedback
+        * Facts vs opinions
         * Creating a problem to solve vs dictating opinions
 
 Studio (60m):
