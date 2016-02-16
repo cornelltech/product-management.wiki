@@ -307,6 +307,7 @@ Lecture (45m):
     * Technical debt management
         * When to repay debt—or not
     * Refactoring
+    * Bottleneck analysis
     * Testing
     * QA
 * Bugfixing
