@@ -280,6 +280,7 @@ Readings:
 * [On product vision drift](http://tilde.club/~goldman/index.html#10-12-14) - Jason Goldman
 * [Kim Scott’s Framework for Being a Better Boss](https://readthink.com/kim-scott-s-framework-for-being-a-better-boss-6b1a81434ab#.wquqphw96) - Erik Devaney
 * [Dis-Org Chart](https://soundcloud.com/hearstartup/20-disorg-chart) - Startup Podcast (podcast)
+* [Don’t create a sense of urgency, foster a sense of purpose.](https://medium.com/@kimber_lockhart/don-t-create-a-sense-of-urgency-foster-a-sense-of-purpose-724e309ecdb0#.wi6lgz9nl) - Kimber Lockhart
 
 Homework:
 
