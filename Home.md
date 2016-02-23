@@ -163,14 +163,14 @@ Learning objectives:
 
 Discussion (45m):
 
-* Product development vs software development
+* Product development vs software development (5m)
     * Goals vs features
     * Following an impact map
 * Review product roadmaps and prioritization (15m)
     * Prioritization strategies
     * Sizing Strategy: The Snake vs. The Fox
     * Thinking through features
-* Software development (30m)
+* Software development (25m)
     * Methodologies: Dive into how encompass multiple attributes
         * Sequencing
         * Documentation
