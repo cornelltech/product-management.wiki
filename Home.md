@@ -170,8 +170,8 @@ Discussion (45m):
     * Prioritization strategies
     * Sizing Strategy: The Snake vs. The Fox
     * Thinking through features
-* Software development (25m)
-    * Methodologies: Dive into how encompass multiple attributes
+* Methodologies (25m)
+    * Attributes
         * Sequencing
         * Documentation
         * Estimation
