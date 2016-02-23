@@ -167,9 +167,10 @@ Discussion (45m):
     * Product quality vs software quality
     * Following an impact map
     * Goals vs features
-* Review product roadmaps and prioritization (15m)
+* Product roadmaps and prioritization (15m)
+    * Forming a roadmap
+    * Sizing strategy: The Snake vs The Fox
     * Prioritization strategies
-    * Sizing Strategy: The Snake vs. The Fox
     * Thinking through features
 * Methodologies (25m)
     * Attributes
