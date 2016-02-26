@@ -172,24 +172,26 @@ Discussion (45m):
     * Sizing strategy: The Snake vs The Fox
     * Prioritization strategies
     * Thinking through features
+    * Translating features to tasks
 * Methodologies (25m)
-    * Attributes
-        * Sequencing
-        * Documentation
+    * Methodology attributes:
         * Estimation
+        * Sequencing
         * Tooling
+        * Deployment
         * Operations
         * Quality control
-        * Deployment
-        * **End Result: Don’t be dogmatic!!**
-    * Fundamentals: Dive into the core product development loop, given a product roadmap/features:
-        * Translating features to tasks
-        * Traction control (setting speed, responding to slippery conditions and roadblocks)
-        * Pace, cadence, rhythm, momentum
-        * Build the right thing vs build the thing right
-        * Speed vs timing
-        * Bottom Line: **Plan, Progress, Postmortem, Proclaim, (Plus the 3 Ps)**
-    * Review the default development process for this semester:
+        * Documentation
+    * There are many methodologies
+        * Don’t be dogmatic!
+    * A generalized methodology
+        * Why agile? Or why not?
+        * Plan, Progress, Postmortem, Proclaim
+            * Build the right thing vs build the thing right
+            * Pace, cadence, rhythm, momentum
+            * Speed vs timing
+            * Traction control (responding to slippery conditions and roadblocks)
+    * A default development process for this semester:
         * Do one week sprints: Tues-Mon
         * Plan each sprint as a team on Tuesday after Startup Studio while class and crit are fresh in your minds. 
             * Define a goal/narrative for each sprint.  
