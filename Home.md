@@ -173,24 +173,26 @@ Discussion (45m):
     * Prioritization strategies
     * Thinking through features
     * Translating features to tasks
-* Methodologies (25m)
-    * Methodology attributes:
-        * Estimation
-        * Sequencing
-        * Tooling
-        * Deployment
-        * Operations
-        * Quality control
-        * Documentation
+* Product development methodologies (25m)
+    * Principles
+        * Build the right thing vs build the thing right
+        * Speed vs timing
+        * Pace, cadence, rhythm, momentum
+        * Traction control (responding to slippery conditions and roadblocks)
     * There are many methodologies
+        * Attributes
+            * Estimation
+            * Sequencing
+            * Tooling
+            * Deployment
+            * Operations
+            * Quality control
+            * Documentation
+        * Why agile? Or why not?
         * Don’t be dogmatic!
     * A generalized methodology
-        * Why agile? Or why not?
-        * Plan, Progress, Postmortem, Proclaim
-            * Build the right thing vs build the thing right
-            * Pace, cadence, rhythm, momentum
-            * Speed vs timing
-            * Traction control (responding to slippery conditions and roadblocks)
+        * 4 Ps: Plan, Progress, Postmortem, Proclaim
+        * + 3 Ps...
     * A default development process for this semester:
         * Do one week sprints: Tues-Mon
         * Plan each sprint as a team on Tuesday after Startup Studio while class and crit are fresh in your minds. 
