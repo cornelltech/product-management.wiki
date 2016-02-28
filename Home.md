@@ -69,7 +69,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1AWuAflKmaVgPXoS7cZ3IkA_8Nukw1sMowCaQRoBOs5Y/edit?usp=sharing) and more [slides](https://www.dropbox.com/s/8guvkfg7nnxtxk0/Data%20%2B%20Product%20-%20Cornell%20Tech%20Product%20Management%20Lectur.pdf?dl=0):
+Lecture (45m, [slides](https://docs.google.com/presentation/d/1AWuAflKmaVgPXoS7cZ3IkA_8Nukw1sMowCaQRoBOs5Y/edit?usp=sharing) and more [slides](https://www.dropbox.com/s/8guvkfg7nnxtxk0/Data%20%2B%20Product%20-%20Cornell%20Tech%20Product%20Management%20Lectur.pdf?dl=0)):
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
