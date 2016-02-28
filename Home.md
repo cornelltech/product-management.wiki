@@ -155,11 +155,11 @@ Homework:
 * Iterate your Sketch
 * Read the readings for the next class
 
-### Session 4: Product + Development Part I (A New Code)
+### Session 4: Product + Development Part I (A New Product)
 
 Learning objectives:
 
-* Students learn how to prioritize features, create product roadmaps, and make consistent forward progress developing their new products
+* Students learn how to create product roadmaps and make consistent forward progress developing their new products
 
 Discussion (45m):
 
