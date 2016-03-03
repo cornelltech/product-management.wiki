@@ -253,6 +253,7 @@ Lecture (45m):
         * How to get back on track—or change track
     * Firefighting
         * Critical bugs
+        * Security breaches
         * Traffic spikes
         * Exceptional use cases
         * Situation control while firefighting
