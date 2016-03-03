@@ -281,7 +281,8 @@ Studio (60m):
 
 Readings:
 
-* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/)- John Allspaw (**read it twice!**)
+* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/) - John Allspaw (**read it twice!**)
+* [The five keys to a successful Google team](https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/) - Julia Rozovsky
 * [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
 * [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
 * [On product vision drift](http://tilde.club/~goldman/index.html#10-12-14) - Jason Goldman
