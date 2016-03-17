@@ -245,19 +245,28 @@ Learning objectives:
 Lecture (45m):
 
 * Managing the process (20m)
-    * Missing milestones
-        * Bad estimation
-        * Ratholes
-        * Build the right thing vs build the thing right
-        * Individual vs systemic issues
-        * How to get back on track—or change track
-    * Firefighting
+    * Rollout Strategies
+        * Targeting audiences
+        * Identifying pain points in scaling
+        * % Rollout vs Experiments
+        * Apps vs the rest of your system
+        * Audience awareness     
+    * Handling Hi-Tempo Situations
         * Critical bugs
         * Security breaches
         * Traffic spikes
         * Exceptional use cases
         * Situation control while firefighting
+    * Missing milestones
+        * Bad estimation
+        * Ratholes
+        * Build the right thing vs build the thing right
+        * Individual vs   issues
+        * How to get back on track—or change track
+    * Moving Plutonium
+        * Keeping the calm
 * Managing the team (25m)
+    * Building Confidence
     * Without authority
         * Leading by building consensus
             * Transparent decision making
@@ -273,11 +282,19 @@ Lecture (45m):
     * Verbal vs written communication
         * Good news vs bad news
 * Post mortems / retros
-    * How to run!
+    * Acute post-morten vs. frequent Retro
+    * Review goals
+    * Gather data
+    * Review data for fail points / breakthoughs
+    * List key learnings
+    * Brainstorm  remediation items
+    * Rank them!!
+
 
 Studio (60m):
 
 * Run a post-mortem on your last few weeks of development. The output should be a checklist of agreed-upon action items by which to improve your development process.
+* Review and update your Stack Ranking, assessing risks and identifying items that can still be broken down.
 
 Readings:
 
@@ -311,6 +328,7 @@ Lecture (45m):
     * Refining the feature set to launch with, given a target audience
         * Feature-complete vs narrative complete
     * Managing product quality for the target audience
+
 * Product quality
     * Software quality vs product quality
     * Technical debt management
@@ -324,12 +342,6 @@ Lecture (45m):
         * Which bugs to fix, and when
     * Assigning the right team member to fix a bug
     * Tracking
-* Rollout Strategies
-    * Targeting audiences
-    * Identifying pain points in scaling
-    * % Rollout vs Experiments
-    * Apps vs the rest of your system
-    * Audience awareness
 * Incorporating Learnings and iterating
     * Data
     * Customer/App Store Feedback
