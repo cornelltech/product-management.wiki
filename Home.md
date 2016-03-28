@@ -382,7 +382,7 @@ Studio (30m):
 
 Guest Discussion (90m):
 
-* Students discuss their understand of PM with Guests
+* Students discuss their understanding of PM with Guests
 * General Instructor-moderated discussion with guest PMs
 
 Readings:
