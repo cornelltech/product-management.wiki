@@ -366,7 +366,7 @@ Readings:
 
 Homework:
 
-* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product.
+* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product
 * Read the readings for the next class
 
 ### Session 7: Product + Product Managers (The Product Manager Awakens)
