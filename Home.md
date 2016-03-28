@@ -290,7 +290,6 @@ Lecture (45m):
     * Brainstorm  remediation items
     * Rank them!!
 
-
 Studio (60m):
 
 * Run a post-mortem on your last few weeks of development. The output should be a checklist of agreed-upon action items by which to improve your development process.
@@ -354,7 +353,7 @@ Studio (60m):
     * Define a rollout strategy to your initial audience
     * Identify any additional tasks it will take to rollout your NCP
     * Review remaining tasks and identify any additional risks to rollout your NCP
-* Critique two other teams’ plans (30m)
+* Critique another team's plans (30m)
     * Does the team have remaining tasks broken down well?
     * Are there risks still uncovered? Keep asking why
 
