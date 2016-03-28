@@ -328,7 +328,6 @@ Lecture (45m):
     * Refining the feature set to launch with, given a target audience
         * Feature-complete vs narrative complete
     * Managing product quality for the target audience
-
 * Product quality
     * Software quality vs product quality
     * Technical debt management
