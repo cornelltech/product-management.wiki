@@ -333,6 +333,7 @@ Lecture (45m):
         * Bottleneck analysis
     * Testing & QA
 * Startup code
+    * What is "high quality" for startup code?
     * Scaffolding, stubbing, and ratholes, revisited
     * Architecture diagram
     * Tech talk
