@@ -340,7 +340,7 @@ Lecture (45m):
 Studio (60m):
 
 * Prepare your tech talk (30m)
-    * Create a system **architecture diagram**
+    * Create a system architecture diagram
     * Review scaffolding, stubbing, ratholes, etc
     * Practice tech talk
 * Share tech talks with another team (30m)
@@ -355,6 +355,8 @@ Readings:
 
 Homework:
 
+* Complete your system **architecture diagram**
+* Prepare your **tech talk** (some teams will be chosen to present during the next class)
 * Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product
 * Read the readings for the next class
 
