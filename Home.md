@@ -317,45 +317,35 @@ Homework:
 
 Learning Objectives:
 
-* Students learn how to approach key decisions that face them when launching a product to an audience under time constraints
+* Students learn how to assess and improve product quality
 
 Lecture (45m):
 
-* Drawing Launch lines
-    * Removing feature creep
-    * Differentiating between milestones vs launches
-    * Refining the feature set to launch with, given a target audience
-        * Feature-complete vs narrative complete
-    * Managing product quality for the target audience
 * Product quality
     * Software quality vs product quality
-    * Technical debt management
+    * Bugs
+        * Severity and coverage
+        * Prioritization: which bugs to fix and when
+        * Who fixes bugs?
+    * Technical debt
         * When to repay debt—or not
-    * Refactoring
-    * Bottleneck analysis
-    * Testing
-    * QA
-* Bugfixing
-    * Measuring Severity
-        * Which bugs to fix, and when
-    * Assigning the right team member to fix a bug
-    * Tracking
-* Incorporating Learnings and iterating
-    * Data
-    * Customer/App Store Feedback
-    * Bug Reports
-    * Crashes
+        * Refactoring
+        * Bottleneck analysis
+    * Testing & QA
+* Startup code
+    * Scaffolding, stubbing, and ratholes, revisited
+    * Architecture diagram
+    * Tech talk
 
 Studio (60m):
 
-* Revisit your NCP (30m)
-    * Review your NCP release line
-    * Define a rollout strategy to your initial audience
-    * Identify any additional tasks it will take to rollout your NCP
-    * Review remaining tasks and identify any additional risks to rollout your NCP
-* Critique another team's plans (30m)
-    * Does the team have remaining tasks broken down well?
-    * Are there risks still uncovered? Keep asking why
+* Prepare your tech talk (30m)
+    * Create a system **architecture diagram**
+    * Review scaffolding, stubbing, ratholes, etc
+    * Practice tech talk
+* Share tech talks with another team (30m)
+    * 15m per team to present and critique
+    * Is it quality "startup code"?
 
 Readings:
 
