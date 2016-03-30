@@ -242,7 +242,7 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture (45m):
+Lecture (45m, [slides](https://docs.google.com/presentation/d/1l1cD8-bRFMNPIWY_A6kOle-yuuYKMsf76RQ4QMWJgGw/edit?usp=sharing)):
 
 * Managing the process (20m)
     * Rollout Strategies
