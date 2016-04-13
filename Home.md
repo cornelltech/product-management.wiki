@@ -308,7 +308,7 @@ Readings:
 
 Homework:
 
-* Complete your checklist from your post-mortem
+* Complete your **post-mortem** and complete the resulting action items
 * Review and update your Stack Ranking, assessing risks and identifying items that can still be broken down.
 * Re-evaluate your NCP line and describe if and why it changed in your weekly status report
 * Read the readings for the next class
