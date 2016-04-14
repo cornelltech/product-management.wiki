@@ -319,7 +319,7 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture (45m):
+Lecture (45m, [slides](https://docs.google.com/presentation/d/11gSRE-8isN0WKhjgl-l4A5he2c2q4fEmDXtEo4QVwpE/edit#slide=id.gf145e128b_1_8)):
 
 * Product quality
     * Software quality vs product quality
