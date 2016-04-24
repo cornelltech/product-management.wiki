@@ -367,15 +367,14 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Studio (30m):
+Discussion (90m):
 
-* Everyone one team individually writes down key learnings and takeaways from the course on index cards
-* Teams review key learnings and takeaways with their team
-
-Guest Discussion (90m):
-
+* Guests:
+    * Chris Maliwat, Head of Product at Warby Parker
+    * Kimberly Lin, Product Manager at Squarespace
+    * Camila Velasquez, Head of Product at Justworks
+    * Shaw Li, Product Manager at CommonBond and Cornell Tech alum
 * Students discuss their understanding of PM with Guests
-* General Instructor-moderated discussion with guest PMs
 
 Readings:
 
