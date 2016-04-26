@@ -370,10 +370,13 @@ Learning objectives:
 Discussion (90m):
 
 * Guests:
-    * Chris Maliwat, Head of Product at Warby Parker
-    * Kimberly Lin, Product Manager at Squarespace
-    * Camila Velasquez, Head of Product at Justworks
+   
+    * Julian Gutman, Product Management Lead at Facebook
     * Shaw Li, Product Manager at CommonBond and Cornell Tech alum
+    * Kimberly Lin, Product Manager at Squarespace
+    * Chris Maliwat, Head of Product at Warby Parker
+    * Camila Velasquez, Head of Product at Justworks
+
 * Students discuss their understanding of PM with Guests
 
 Readings:
