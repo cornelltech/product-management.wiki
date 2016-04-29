@@ -367,7 +367,7 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Discussion (90m):
+Lecture (90m, [slides](https://docs.google.com/presentation/d/1n2-YpNfC-6-e1N0NQCKAhGTY-P_iRMlHOMxoMDaY6Vw/edit?usp=sharing)):
 
 * Guests:
    
