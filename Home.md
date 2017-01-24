@@ -6,7 +6,7 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGbsebB1ULwHGYUlprdCXkGJc0ybo/edit?usp=sharing)):
+Lecture ([slides](https://docs.google.com/presentation/d/11RsdG8_loi_nCsHCSO-wO47e3U4RnAzkmG-E4AJ2hvw/edit?usp=sharing)):
 
 * Preview of the entire course
 * Introduction to product management
@@ -39,12 +39,6 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/1khji8QJw3Q3eDoLGb
         * Setting semester Goals
 * Q&A
 
-Studio (60m):
-
-* Grab your whiteboard and start creating your System Diagram (30m)
-* Present your System Diagram to two other teams (30m)
-    * Does it make sense? Is it clear? Are there things missing?
-
 Readings:
 
 * [Evolution of the Product Manager](https://queue.acm.org/detail.cfm?id=2683579) - Ellen Chisa
@@ -69,7 +63,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1AWuAflKmaVgPXoS7cZ3IkA_8Nukw1sMowCaQRoBOs5Y/edit?usp=sharing) and more [slides](https://www.dropbox.com/s/8guvkfg7nnxtxk0/Data%20%2B%20Product%20-%20Cornell%20Tech%20Product%20Management%20Lectur.pdf?dl=0)):
+Lecture:
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
@@ -77,15 +71,6 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/1AWuAflKmaVgPXoS7c
     * Segments, Cohorts
 * Improving, optimizing, and socializing 
     * Experiments, Funnels, Dashboards
-
-Studio (60m):
-
-* Create the initial version of your Dashboard (30m)
-* Review your Dashboard with two other teams (30m)
-    * What story does the dashboard tell?
-    * Is there a KPI that just HAS to be there?
-    * What KPIs seem redundant or nonessential or off-narrative?
-    * Should anything be segmented?
 
 Readings:
 
@@ -111,7 +96,7 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1r_X_Ecr7uuoHgEcX17qm3L5rBUEpcx9-uAOme0tspl8/edit?usp=sharing)):
+Lecture:
 
 * A PM’s approach to design
     * Completeness: What are the loops?
@@ -130,16 +115,6 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/1r_X_Ecr7uuoHgEcX1
         * Criticism vs feedback
         * Facts vs opinions
         * Creating a problem to solve vs dictating opinions
-
-Studio (60m):
-
-* Deconstruct an app (30m)
-    * What are the core loops?
-    * What are they key calls to action?
-    * What are the repeatable elements?
-    * What can be optimized (or what friction can be removed)?
-        * How would you give feedback to a designer on this?
-* Share and discuss your deconstruction with 2 other people (30m)
 
 Readings:
 
@@ -161,7 +136,7 @@ Learning objectives:
 
 * Students learn how to create product roadmaps and make consistent forward progress developing their new products
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1YoPuM85qxUm8CgWOqjG3NYrH1fmhl-7kKL_0VIWjMqU/edit?usp=sharing)):
+Lecture:
 
 * Product development vs software development (5m)
     * Product quality vs software quality
@@ -208,11 +183,7 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/1YoPuM85qxUm8CgWOq
             * Meet virtually (hangouts, slack) or in person and do a standup
                 * what you did/didn’t do
                 * what’s next
-                * what’s blocking you/where you need help</td>
-
-Studio (60m):
-
-* Teams agree (in writing) on a development process for the semester and begin to develop their product roadmaps
+                * what’s blocking you/where you need help
 
 Homework:
 
@@ -242,7 +213,7 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/1l1cD8-bRFMNPIWY_A6kOle-yuuYKMsf76RQ4QMWJgGw/edit?usp=sharing)):
+Lecture:
 
 * Managing the process (20m)
     * Rollout Strategies
@@ -290,11 +261,6 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/1l1cD8-bRFMNPIWY_A
     * Brainstorm  remediation items
     * Rank them!!
 
-Studio (60m):
-
-* Run a post-mortem on your last few weeks of development. The output should be a checklist of agreed-upon action items by which to improve your development process.
-* Review and update your Stack Ranking, assessing risks and identifying items that can still be broken down.
-
 Readings:
 
 * [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/) - John Allspaw (**read it twice!**)
@@ -319,7 +285,7 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture (45m, [slides](https://docs.google.com/presentation/d/11gSRE-8isN0WKhjgl-l4A5he2c2q4fEmDXtEo4QVwpE/edit#slide=id.gf145e128b_1_8)):
+Lecture:
 
 * Product quality
     * Software quality vs product quality
@@ -337,16 +303,6 @@ Lecture (45m, [slides](https://docs.google.com/presentation/d/11gSRE-8isN0WKhjgl
     * Scaffolding, stubbing, and ratholes, revisited
     * Architecture diagram
     * Tech talk
-
-Studio (60m):
-
-* Prepare your tech talk (30m)
-    * Create a system architecture diagram
-    * Review scaffolding, stubbing, ratholes, etc
-    * Practice tech talk
-* Share tech talks with another team (30m)
-    * 15m per team to present and critique
-    * Is it quality "startup code"?
 
 Readings:
 
@@ -367,7 +323,7 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Lecture (90m, [slides](https://docs.google.com/presentation/d/1n2-YpNfC-6-e1N0NQCKAhGTY-P_iRMlHOMxoMDaY6Vw/edit?usp=sharing)):
+Lecture:
 
 * Guests:
    
