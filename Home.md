@@ -51,10 +51,8 @@ Readings:
 Homework:
 
 * Iterate your **Narrative**
-* Set team and personal **Goals** for the semester
-* Create the initial version **System Diagram**, and **Wedge**
-* Think about and describe your potential **Market Size** and **Initial Audience** in a paragraph or two
-* Think about and list out possible **KPIs** you should measure for your startup
+* Create the initial version of your **System Diagram & Wedge**
+* Describe your potential **Market Size & Initial Audience** in a paragraph or two
 * Read this week’s readings and the readings for the next class
 
 ### Session 2: Product + Data (Attack of the Data)
