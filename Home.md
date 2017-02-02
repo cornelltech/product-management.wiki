@@ -84,7 +84,6 @@ Readings:
 Homework:
 
 * Complete the initial version of your **Dashboard**
-* Execute in initial **Design Sprint** around your product narrative, starting from your System Diagram and including User Story, Mindmap, Crazy 8s, Solution Sketch, and Voting artifacts; teams choose a User Story together, create Mindmap, Crazy 8s, and Solution Sketch artifacts individually, and Voting together as a team
 * Choose some of your favorite apps and make sure they are downloaded on your device for next class; _**print out**_ three screenshots you want to discuss/critique and bring them to class
 * Read the readings for the next class
 
@@ -125,7 +124,7 @@ Readings:
 
 Homework:
 
-* Iterate your Sketch
+* Execute in initial **Design Sprint** around your product narrative, starting from your System Diagram and including User Story, Mindmap, Crazy 8s, Solution Sketch, and Voting artifacts; teams choose a User Story together, create Mindmap, Crazy 8s, and Solution Sketch artifacts individually, and Voting together as a team
 * Read the readings for the next class
 
 ### Session 4: Product + Development Part I (A New Product)
