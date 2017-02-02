@@ -84,7 +84,7 @@ Readings:
 Homework:
 
 * Complete the initial version of your **Dashboard**
-* Execute a *complete* design sprint around your product narrative, including **Unpack**, **Sketch**, and **Pretotype** artifacts—they will probably be wrong, but will generate lots of insights and questions
+* Execute in initial **Design Sprint** around your product narrative, starting from your System Diagram and including User Story, Mindmap, Crazy 8s, Solution Sketch, and Voting artifacts; teams choose a User Story together, create Mindmap, Crazy 8s, and Solution Sketch artifacts individually, and Voting together as a team
 * List your favorite apps and make sure they are downloaded on your device for next class
 * Read the readings for the next class
 
