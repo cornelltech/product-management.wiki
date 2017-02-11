@@ -250,7 +250,7 @@ Lecture:
     * Verbal vs written communication
         * Good news vs bad news
 * Post mortems / retros
-    * Acute post-morten vs. frequent Retro
+    * Acute post-mortem vs. frequent retro
     * Review goals
     * Gather data
     * Review data for fail points / breakthoughs
