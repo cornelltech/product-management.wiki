@@ -133,7 +133,7 @@ Learning objectives:
 
 * Students learn how to create product roadmaps and make consistent forward progress developing their new products
 
-Lecture:
+Lecture ([slides](https://docs.google.com/presentation/d/1UuhxDaAcqoqY4Z1X-s0g1Olf4EgaM1ovxmmsJa3IRkM/edit?usp=sharing)):
 
 * Product development vs software development (5m)
     * Product quality vs software quality
