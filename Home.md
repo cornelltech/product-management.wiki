@@ -266,9 +266,7 @@ Readings:
 
 Homework:
 
-* Complete your **post-mortem** and complete the resulting action items
-* Review and update your Stack Ranking, assessing risks and identifying items that can still be broken down.
-* Re-evaluate your NCP line and describe if and why it changed in your weekly status report
+* Perform a **Blameless Post-Mortem** (see John Allspaw's article in the readings)
 * Read the readings for the next class
 
 ### Session 6: Product + Development III (Return of the Product Manager)
@@ -304,9 +302,7 @@ Readings:
 
 Homework:
 
-* Complete your system **architecture diagram**
-* Prepare your **tech talk** (some teams will be chosen to present during the next class)
-* Teams discuss their key learnings and takeaways from the course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product
+* Prepare your **Key Learnings and Takeaways** from this course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product in Startup Studio
 * Read the readings for the next class
 
 ### Session 7: Product + Product Managers (The Product Manager Awakens)
