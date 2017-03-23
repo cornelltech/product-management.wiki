@@ -266,7 +266,7 @@ Readings:
 
 Homework:
 
-* Perform a **Blameless Post-Mortem** (see John Allspaw's article in the readings)
+* Perform a **Blameless Post-Mortem**, at least two stories, five whys each (also see John Allspaw's article in the readings)
 * Read the readings for the next class
 
 ### Session 6: Product + Development III (Return of the Product Manager)
