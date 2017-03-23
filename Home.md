@@ -205,7 +205,7 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture:
+Lecture (*this lecture was cancelled due to snow day*):
 
 * Managing the process (20m)
     * Rollout Strategies
@@ -275,7 +275,7 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture:
+Lecture ([slides](https://docs.google.com/presentation/d/1oxKjQVhr9GT5erqOFyRPJQkeb4W8BH8sD4cmbOJL9pA/edit?usp=sharing)):
 
 * Product quality
     * Software quality vs product quality
