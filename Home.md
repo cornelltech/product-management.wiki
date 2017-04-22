@@ -311,17 +311,10 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Lecture:
+Lecture ([slides](https://docs.google.com/presentation/d/1niJ6t5wvK0HrR3PKaTA1ayS6fAWmj0korGXNvNIlZpA/edit?usp=sharing)):
 
-* Guests:
-   
-    * Julian Gutman, Product Management Lead at Facebook
-    * Shaw Li, Product Manager at CommonBond and Cornell Tech alum
-    * Kimberly Lin, Product Manager at Squarespace
-    * Chris Maliwat, Head of Product at Warby Parker
-    * Camila Velasquez, Head of Product at Justworks
-
-* Students discuss their understanding of PM with Guests
+* Guest panel
+    * Students discuss their understanding of PM with Guests
 
 Readings:
 
