@@ -6,7 +6,7 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture ([slides](https://docs.google.com/presentation/d/11RsdG8_loi_nCsHCSO-wO47e3U4RnAzkmG-E4AJ2hvw/edit?usp=sharing)):
+Lecture ([slides](https://docs.google.com/)):
 
 * Preview of the entire course
 * Introduction to product management
@@ -36,7 +36,7 @@ Lecture ([slides](https://docs.google.com/presentation/d/11RsdG8_loi_nCsHCSO-wO4
         * Applying to your basic strategy
     * Long vs short-term strategy
         * Product strategy (vision + goals) vs product roadmap (features + NCP)
-        * Setting semester Goals
+        * Setting Goals
 * Q&A
 
 Readings:
@@ -46,13 +46,12 @@ Readings:
 * [The Five Traps of High-Stakes Decision Making](https://hbr.org/2013/11/the-five-traps-of-high-stakes-decision-making) - Michael C. Mankins
 * [The Art of Waiting](https://medium.com/hackerpreneur-magazine/the-art-of-waiting-6ebb3ebae144) - Ajay Rajani
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
-* [What does this man have to do with your app?](https://medium.com/@Borthwick/what-does-this-man-have-to-do-with-your-app-f4e124433ab1) - John Borthwick
+* Optional: [NY Product Conference 2017 Notes](https://medium.com/pminsider/build-products-users-want-2018-new-york-product-conference-highlights-639526403222)
 
 Homework:
-
-* Iterate your **Narrative**
-* Create the initial version of your **System Diagram & Wedge**
+* Create the initial version of your **Narrative, System Diagram & Wedge** for your project
 * Describe your potential **Market Size & Initial Audience** in a paragraph or two
+* Fill out Product Development prioritization worksheet for your project (or an assigned app)
 * Read this week’s readings and the readings for the next class
 
 ### Session 2: Product + Data (Attack of the Data)
@@ -61,7 +60,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture ([slides](https://docs.google.com/presentation/d/1xvL6egaaHr-8ccZXzvFRTk_SoB9Q8ESvyoKEXQpYIqE/edit?usp=sharing) and more [slides](https://www.dropbox.com/s/9snnmhylhz2enw8/Cornell%20Tech%20-%20Data%20%26%20Product%20-%20Feb%202%202017.pdf?dl=0)):
+Lecture ([slides]():
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
@@ -93,7 +92,7 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Lecture ([slides](https://docs.google.com/presentation/d/1imkquv90rOAqxtP2f35elf4mwHNl8K5_gsndCVVeM2c/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * A PM’s approach to design
     * Completeness: What are the loops?
@@ -133,7 +132,7 @@ Learning objectives:
 
 * Students learn how to create product roadmaps and make consistent forward progress developing their new products
 
-Lecture ([slides](https://docs.google.com/presentation/d/1UuhxDaAcqoqY4Z1X-s0g1Olf4EgaM1ovxmmsJa3IRkM/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Product development vs software development (5m)
     * Product quality vs software quality
@@ -275,7 +274,7 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture ([slides](https://docs.google.com/presentation/d/1oxKjQVhr9GT5erqOFyRPJQkeb4W8BH8sD4cmbOJL9pA/edit?usp=sharing)):
+Lecture ([slides](https://docs.google.com/)):
 
 * Product quality
     * Software quality vs product quality
@@ -311,7 +310,7 @@ Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
 
-Lecture ([slides](https://docs.google.com/presentation/d/1niJ6t5wvK0HrR3PKaTA1ayS6fAWmj0korGXNvNIlZpA/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Guest panel
     * Students discuss their understanding of PM with Guests
