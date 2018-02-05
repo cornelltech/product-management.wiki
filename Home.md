@@ -6,7 +6,7 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture ([slides](https://docs.google.com/)):
+Lecture ([slides](https://docs.google.com/presentation/d/1psINh41ry6N3r1zJw6IoURWe3s5QzVEcH6yzDhTylDI/edit?usp=sharing)):
 
 * Preview of the entire course
 * Introduction to product management
