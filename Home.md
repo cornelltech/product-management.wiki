@@ -60,7 +60,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture ([slides]():
+Lecture ([slides](https://docs.google.com/presentation/d/1ABuGHBSG0aPZ6QQB8mVPT_uw2VsHIdmA4pLUdL6z0hI/edit?usp=sharing):
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
@@ -83,6 +83,7 @@ Readings:
 Homework:
 
 * Complete the initial version of your **Dashboard**
+* Create a sample **experiment** (See Slide 32)
 * Choose some of your favorite apps and make sure they are downloaded on your device for next class; _**print out**_ three screenshots you want to discuss/critique and bring them to class
 * Read the readings for the next class
 
