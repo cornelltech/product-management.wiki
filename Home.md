@@ -298,7 +298,7 @@ Readings:
 
 Homework:
 
-* Prepare your **Key Learnings and Takeaways** from this course, and prepare to share an example with the class that demonstrates how what they learned about product management had a meaningful impact on the development of their product in Startup Studio
+* Complete the pre-mortem you started in class
 * Read the readings for the next class
 
 ### Session 7: Product + Product Managers (The Product Manager Awakens)
