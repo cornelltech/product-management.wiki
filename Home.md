@@ -275,24 +275,20 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture ([slides](https://docs.google.com/)):
+Lecture ([slides](https://docs.google.com/presentation/d/16T4YifW3wcg2349ymgEWf02-uLLO_2lVdi_G10-OXr4/edit?usp=sharing)):
 
 * Product quality
     * Software quality vs product quality
     * Bugs
         * Severity and coverage
         * Prioritization: which bugs to fix and when
-        * Who fixes bugs?
+    * Architecture
+        * Bottleneck analysis
     * Technical debt
         * When to repay debt—or not
         * Refactoring
-        * Bottleneck analysis
-    * Testing & QA
-* Startup code
-    * What is "high quality" for startup code?
-    * Scaffolding, stubbing, and ratholes, revisited
-    * Architecture diagram
-    * Tech talk
+* Pre-mortems
+    * When and how
 
 Readings:
 
