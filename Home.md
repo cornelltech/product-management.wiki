@@ -186,7 +186,7 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture (*this lecture was cancelled due to snow day*):
+Lecture : ([slides](https://docs.google.com/presentation/d/e/2PACX-1vTQ8ss3mm2oC2TRKVYs9rdGumMtwH2Fvtm-5Fd8ti07j_mdSjzgTOMxaaTSBKxouSotiYcKBJQY8VmO/pub?start=false&loop=false&delayms=60000))
 
 * Managing the process
     * Handling Hi-Tempo Situations
