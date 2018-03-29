@@ -135,58 +135,39 @@ Learning objectives:
 
 Lecture ([slides]()):
 
-* Product development vs software development (5m)
+* Product development vs software development
     * Product quality vs software quality
     * Following an impact map
     * Goals vs features
-* Product roadmaps and prioritization (15m)
+* Product roadmaps and prioritization
+    * Build the right thing vs build the thing right
     * Forming a roadmap
     * Sizing strategy: The Snake vs The Fox
     * Prioritization strategies
     * Thinking through features
     * Translating features to tasks
-* Product development methodologies (25m)
-    * Principles
-        * Build the right thing vs build the thing right
-        * Speed vs timing
-        * Pace, cadence, rhythm, momentum
-        * Traction control (responding to slippery conditions and roadblocks)
-    * There are many methodologies
-        * Attributes
-            * Estimation
-            * Sequencing
-            * Tooling
-            * Deployment
-            * Operations
-            * Quality control
-            * Documentation
-        * Why agile? Or why not?
-        * Don’t be dogmatic!
+* Rollout Strategies
+    * Targeting audiences
+    * Identifying pain points in scaling
+    * % Rollout vs Experiments
+    * Apps vs the rest of your system
+    * Audience awareness     
+* There are many methodologies
+    * Why agile? Or why not?
+    * Don’t be dogmatic!
     * A generalized methodology
         * 4 Ps: Plan, Progress, Postmortem, Proclaim
         * + 3 Ps...
-    * A default development process for this semester:
-        * Do one week sprints: Tues-Mon
-        * Plan each sprint as a team on Tuesday after Startup Studio while class and crit are fresh in your minds. 
-            * Define a goal/narrative for each sprint.  
-            * Estimate the work you plan to do during this sprint.
-        * Have end-of-sprint review Monday each week. 
-            * Pencils down.  
-            * You will review what was done (demo it) and reflect on how the week went, what improvements could be made (mini-retrospective).  
-            * You should always have meaningful progress to share for Startup Studio (save the artifacts).
-            * Send out your status report
-        * Have "daily" standups
-            * Determine the days of week you will update each other.  Keep this fixed
-            * Meet virtually (hangouts, slack) or in person and do a standup
-                * what you did/didn’t do
-                * what’s next
-                * what’s blocking you/where you need help
+* How things go wrong
+    * Bad estimation
+    * Ratholes
+    * Build the right thing vs build the thing right
+    * Individual vs   issues
+    * How to get back on track—or change track
 
 Homework:
 
 * Compare your individual Product Development Prioritization worksheets as a team and create a team **Product Development Prioritization**
-* Draft and agree on a **Development Process** you will use this semester
-* Read the readings for the next class
 
 Readings:
 
@@ -207,51 +188,20 @@ Learning objectives:
 
 Lecture (*this lecture was cancelled due to snow day*):
 
-* Managing the process (20m)
-    * Rollout Strategies
-        * Targeting audiences
-        * Identifying pain points in scaling
-        * % Rollout vs Experiments
-        * Apps vs the rest of your system
-        * Audience awareness     
+* Managing the process
     * Handling Hi-Tempo Situations
         * Critical bugs
         * Security breaches
         * Traffic spikes
         * Exceptional use cases
         * Situation control while firefighting
-    * Missing milestones
-        * Bad estimation
-        * Ratholes
-        * Build the right thing vs build the thing right
-        * Individual vs   issues
-        * How to get back on track—or change track
     * Moving Plutonium
         * Keeping the calm
-* Managing the team (25m)
-    * Building Confidence
-    * Without authority
-        * Leading by building consensus
-            * Transparent decision making
-            * Buy-in and persuasion
-            * Mutual goal-setting
+* Managing the team
+    * Leading through transparency
     * Setting team tone
-        * Reminding team of vision and strategy day-to-day (the "why")
-        * How to measure buy-in to vision
     * Interpersonal dynamics
-        * Reflective listening
-        * When to 1:1, how to be effective
-        * Conflict resolution and mediation
-    * Verbal vs written communication
-        * Good news vs bad news
-* Post mortems / retros
-    * Acute post-mortem vs. frequent retro
-    * Review goals
-    * Gather data
-    * Review data for fail points / breakthoughs
-    * List key learnings
-    * Brainstorm  remediation items
-    * Rank them!!
+    * Post mortems / retros
 
 Readings:
 
@@ -267,7 +217,7 @@ Readings:
 Homework:
 
 * Perform a **Blameless Post-Mortem**, at least two stories, five whys each (also see John Allspaw's article in the readings)
-* Read the readings for the next class
+* Read the readings for the next class (Class 4)
 
 ### Session 6: Product + Development III (Return of the Product Manager)
 
