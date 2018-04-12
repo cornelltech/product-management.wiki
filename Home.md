@@ -167,7 +167,7 @@ Lecture ([slides](https://docs.google.com/presentation/d/1871_xQKzbsTv1iftWBoBjm
 
 Homework:
 
-* Compare your individual Product Development Prioritization worksheets as a team and create a team **Product Development Prioritization**
+* Compare your individual Product Development Prioritization worksheets as a team and create a team Product Development Prioritization till end of Semester [Submit your homework here](https://goo.gl/forms/laUgXyAt00Sgevna2)
 
 Readings:
 
