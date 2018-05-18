@@ -60,7 +60,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture ([slides](https://docs.google.com/presentation/d/1ABuGHBSG0aPZ6QQB8mVPT_uw2VsHIdmA4pLUdL6z0hI/edit?usp=sharing):
+Lecture ([slides](https://docs.google.com/presentation/d/1ABuGHBSG0aPZ6QQB8mVPT_uw2VsHIdmA4pLUdL6z0hI/edit?usp=sharing)):
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
