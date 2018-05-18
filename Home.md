@@ -93,7 +93,7 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Lecture ([slides]()):
+Lecture ([slides](https://docs.google.com/presentation/d/1Wn_wVBtlP-r6mB4Oer1xoef4SjAaYFMawYsk4Xy6s-Y/edit?usp=sharing)):
 
 * A PM’s approach to design
     * Completeness: What are the loops?
