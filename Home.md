@@ -54,6 +54,8 @@ Homework:
 * Fill out Product Development prioritization worksheet for your project (or an assigned app)
 * Read this week’s readings and the readings for the next class
 
+---
+
 ### Session 2: Product + Data (Attack of the Data)
 
 Learning Objectives:
@@ -86,6 +88,8 @@ Homework:
 * Create a sample **experiment** (See Slide 32)
 * Choose some of your favorite apps and make sure they are downloaded on your device for next class; _**print out**_ three screenshots you want to discuss/critique and bring them to class
 * Read the readings for the next class
+
+---
 
 ### Session 3: Product + Design (Revenge of the Users)
 
@@ -127,6 +131,8 @@ Homework:
 * Execute an initial **Design Sprint** around your product narrative: teams choose a User Story together, create Mindmap, Crazy 8s, and Solution Sketch artifacts individually, and then Voting together as a team
 * Read the readings for the next class
 
+---
+
 ### Session 4: Product + Development Part I (A New Product)
 
 Learning objectives:
@@ -162,7 +168,7 @@ Lecture ([slides]()):
     * Bad estimation
     * Ratholes
     * Build the right thing vs build the thing right
-    * Individual vs   issues
+    * Individual vs issues
     * How to get back on track—or change track
 
 Homework:
@@ -179,6 +185,8 @@ Readings:
 * [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
 * [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
 * [Agility Follows an S-Curve](https://medium.com/@sandofsky/agility-follows-an-s-curve-9c9f48610bd1#.t0iwqxpba) - Ben Sandofsky
+
+---
 
 ### Session 5: Product + Development II (The Code Strikes Back)
 
@@ -219,6 +227,8 @@ Homework:
 * Perform a **Blameless Post-Mortem**, at least two stories, five whys each (also see John Allspaw's article in the readings) [Submit Work Here](https://goo.gl/forms/vQoc3ABQybmusehn1)
 * Read the readings for the next class (Class 4)
 
+---
+
 ### Session 6: Product + Development III (Return of the Product Manager)
 
 Learning Objectives:
@@ -251,6 +261,8 @@ Homework:
 * Complete the pre-mortem you started in class
 * Read the readings for the next class
 
+---
+
 ### Session 7: Product + The World (The Product Manager Awakens)
 
 Learning objectives:
@@ -258,6 +270,8 @@ Learning objectives:
 * Students learn how product managers can effectively incorporate additional sources of requirements, including security, privacy, legal, regulatory compliance, and ethics.
 
 Lecture ([slides]()):
+
+---
 
 ### Session 8: Product + Product Managers (The Last Product Manager)
 
