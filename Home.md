@@ -219,7 +219,7 @@ Homework:
 * Perform a **Blameless Post-Mortem**, at least two stories, five whys each (also see John Allspaw's article in the readings) [Submit Work Here](https://goo.gl/forms/vQoc3ABQybmusehn1)
 * Read the readings for the next class (Class 4)
 
-### Session 6: Product + Development III (Return of the Product Manager) **(in TATA J327)**
+### Session 6: Product + Development III (Return of the Product Manager)
 
 Learning Objectives:
 
@@ -251,7 +251,11 @@ Homework:
 * Complete the pre-mortem you started in class
 * Read the readings for the next class
 
-### Session 7: Product + Product Managers (The Product Manager Awakens)
+### Session 7: Product + The World (The Product Manager Awakens)
+
+
+
+### Session 8: Product + Product Managers (The Last Product Manager)
 
 Learning objectives:
 
