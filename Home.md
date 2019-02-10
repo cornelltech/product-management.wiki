@@ -6,7 +6,7 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture ([slides](https://docs.google.com/presentation/d/1psINh41ry6N3r1zJw6IoURWe3s5QzVEcH6yzDhTylDI/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Preview of the entire course
 * Introduction to product management
@@ -60,7 +60,7 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
-Lecture ([slides](https://docs.google.com/presentation/d/1ABuGHBSG0aPZ6QQB8mVPT_uw2VsHIdmA4pLUdL6z0hI/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Raw data & measurement 
     * Types of Data available and how to leverage them
@@ -93,7 +93,7 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Lecture ([slides](https://docs.google.com/presentation/d/1Wn_wVBtlP-r6mB4Oer1xoef4SjAaYFMawYsk4Xy6s-Y/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * A PM’s approach to design
     * Completeness: What are the loops?
@@ -133,7 +133,7 @@ Learning objectives:
 
 * Students learn how to create product roadmaps and make consistent forward progress developing their new products
 
-Lecture ([slides](https://docs.google.com/presentation/d/1871_xQKzbsTv1iftWBoBjmkWnn7nRyDKRm7ybBPB7ds/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Product development vs software development
     * Product quality vs software quality
@@ -186,7 +186,7 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture : ([slides](https://docs.google.com/presentation/d/e/2PACX-1vTQ8ss3mm2oC2TRKVYs9rdGumMtwH2Fvtm-5Fd8ti07j_mdSjzgTOMxaaTSBKxouSotiYcKBJQY8VmO/pub?start=false&loop=false&delayms=60000))
+Lecture ([slides]()):
 
 * Managing the process
     * Handling Hi-Tempo Situations
@@ -225,7 +225,7 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
-Lecture ([slides](https://docs.google.com/presentation/d/16T4YifW3wcg2349ymgEWf02-uLLO_2lVdi_G10-OXr4/edit?usp=sharing)):
+Lecture ([slides]()):
 
 * Product quality
     * Software quality vs product quality
@@ -253,7 +253,11 @@ Homework:
 
 ### Session 7: Product + The World (The Product Manager Awakens)
 
+Learning objectives:
 
+* Students learn how product managers can effectively incorporate additional sources of requirements, including security, privacy, legal, regulatory compliance, and ethics.
+
+Lecture ([slides]()):
 
 ### Session 8: Product + Product Managers (The Last Product Manager)
 
