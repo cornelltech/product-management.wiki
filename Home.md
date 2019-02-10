@@ -41,14 +41,12 @@ Lecture ([slides]()):
 
 Readings:
 
-<!-- 
 * [Evolution of the Product Manager](https://queue.acm.org/detail.cfm?id=2683579) - Ellen Chisa
 * [The New Tech CEO Archetype](http://avc.com/2015/08/the-new-tech-ceo-archetype) - Fred Wilson
 * [The Five Traps of High-Stakes Decision Making](https://hbr.org/2013/11/the-five-traps-of-high-stakes-decision-making) - Michael C. Mankins
 * [The Art of Waiting](https://medium.com/hackerpreneur-magazine/the-art-of-waiting-6ebb3ebae144) - Ajay Rajani
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
 * Optional: [NY Product Conference 2017 Notes](https://medium.com/pminsider/build-products-users-want-2018-new-york-product-conference-highlights-639526403222)
--->
 
 Homework:
 * Create the initial version of your **Narrative, System Diagram & Wedge** for your project
