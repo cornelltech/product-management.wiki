@@ -6,39 +6,6 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
-Lecture ([slides]()):
-
-* Preview of the entire course
-* Introduction to product management
-    * Six phases of a big project (and how to counter)
-    * 4 D’s of PM 
-    * What is a PM? (hint: it’s not a Project Manager: line vs dot)
-    * The Product part vs the Management part
-    * What does a PM do and not do
-    * Heads up vs heads down
-* Directionality
-    * [Illustration](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e) that this is not a linear process
-    * @goldman’s fog metaphor
-    * Xeno’s paradox
-* Developing a meaningful and impactful product strategy
-    * Review basic product strategy
-        * Narrative
-        * System Diagram
-        * Wedges
-        * NCP
-        * Scaffolding and stubbing your product
-    * Modeling for high impact
-        * Why high impact is where startups live
-        * Audience 
-            * 1/9/90 rule
-            * How it changes as your startup changes
-            * Early Adopters 
-        * Applying to your basic strategy
-    * Long vs short-term strategy
-        * Product strategy (vision + goals) vs product roadmap (features + NCP)
-        * Setting Goals
-* Q&A
-
 Readings:
 
 * [Evolution of the Product Manager](https://queue.acm.org/detail.cfm?id=2683579) - Ellen Chisa
@@ -48,12 +15,6 @@ Readings:
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
 * Optional: [NY Product Conference 2018 Notes](https://medium.com/pminsider/highlights-from-new-york-product-conference-2018-c694eb404d3b)
 
-Homework:
-* Create the initial version of your **Narrative, System Diagram & Wedge** for your project
-* Describe your potential **Market Size & Initial Audience** in a paragraph or two
-* Fill out Product Development prioritization worksheet for your project (or an assigned app)
-* Read this week’s readings and the readings for the next class
-
 ---
 
 ### Session 2: Product + Data (Attack of the Data)
@@ -61,33 +22,6 @@ Homework:
 Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
-
-Lecture ([slides]()):
-
-* Raw data & measurement 
-    * Types of Data available and how to leverage them
-* Inferring causal relationships
-    * Segments, Cohorts
-* Improving, optimizing, and socializing 
-    * Experiments, Funnels, Dashboards
-
-Readings:
-
-* [Product + Data, 101](http://drjasondavis.com/blog/2015/4/9/product-data-and-your-startup) - Jason Davis
-* [The Experiment Experiment](http://www.npr.org/sections/money/2016/01/15/463237871/episode-677-the-experiment-experiment) - Planet Money (podcast)
-* [Funnel Optimization 101](http://500.co/get-more-conversions-now-funnel-optimization-101) - 500 Startups
-* [Usability Testing Hints, Tips and Guidelines](http://www.uxforthemasses.com/usability-testing/) - Neil Turner
-* [Net Promoter](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
-* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrison
-* [Data Driven Products Now!](http://mcfunley.com/data-driven-products-now) - Dan McKinley
-* [Growth vs Retention](http://avc.com/2015/07/growth-vs-retention/) - Fred Wilson
-
-Homework:
-
-* Complete the initial version of your **Dashboard**
-* Create a sample **experiment** (See Slide 32)
-* Choose some of your favorite apps and make sure they are downloaded on your device for next class; _**print out**_ three screenshots you want to discuss/critique and bring them to class
-* Read the readings for the next class
 
 ---
 
@@ -97,40 +31,6 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
-Lecture ([slides]()):
-
-* A PM’s approach to design
-    * Completeness: What are the loops?
-    * Focus: Where is the call to action?
-    * Simplicity: The best design is no design
-    * Scalability: How to leverage design frameworks and style guides
-    * Flexibility: Leaving space for variation and iteration
-    * Speed: Why speed and responsiveness matters
-* A PM’s relationship with designers
-    * Understanding your skills and your designer's skills
-        * Differentiation between: Interaction Design, Visual Design, Graphic Design, Illustration
-        * What to leverage, how, and when
-    * Arming your designers with knowledge early on (and not arming them with your opinions after execution)
-        * The risk of placing design in a waterfall
-    * How to provide feedback
-        * Criticism vs feedback
-        * Facts vs opinions
-        * Creating a problem to solve vs dictating opinions
-
-Readings:
-
-* [What Designers can Learn from Product Managers](https://medium.com/@joulee/what-designers-can-learn-from-pms-3aa285f511bc#.ymruetf4e) - Julie Zhuo
-* [Four Things Working at Facebook Has Taught Me About Design Critique](https://medium.com/facebook-design/critique-is-an-important-part-of-any-design-process-whether-you-work-as-part-of-a-team-or-solo-ef3dcb299ce3#.j5c3x0x82) - Tanner Christensen
-* [Hypothetical Futures & Product Design](http://blog.capwatkins.com/hypothetical-futures-product-design) - Cap Watkins
-* [4 Invisible User Experiences you Never Knew About](https://medium.com/hackerpreneur-magazine/4-invisible-user-experiences-you-d13cc9c3c7ab#.co640r5j6) - Michael Wong (skip to section on Uber)
-* [Four Questions Towards Understanding User Adoption of Your Product](https://medium.com/@joshelman/four-questions-to-understanding-adoption-8fc499910e8a) - Josh Elman
-* [The 7-Step-Paul-Rand Logo-Test](https://medium.com/entrepreneur-s-handbook/the-7-step-paul-rand-logo-test-5c7b546af17b#.4ztfhozd4) - Dave Schools
-
-Homework:
-
-* Execute an initial **Design Sprint** around your product narrative: teams choose a User Story together, create Mindmap, Crazy 8s, and Solution Sketch artifacts individually, and then Voting together as a team
-* Read the readings for the next class
-
 ---
 
 ### Session 4: Product + Development Part I (A New Product)
@@ -138,53 +38,6 @@ Homework:
 Learning objectives:
 
 * Students learn how to create product roadmaps and make consistent forward progress developing their new products
-
-Lecture ([slides]()):
-
-* Product development vs software development
-    * Product quality vs software quality
-    * Following an impact map
-    * Goals vs features
-* Product roadmaps and prioritization
-    * Build the right thing vs build the thing right
-    * Forming a roadmap
-    * Sizing strategy: The Snake vs The Fox
-    * Prioritization strategies
-    * Thinking through features
-    * Translating features to tasks
-* Rollout Strategies
-    * Targeting audiences
-    * Identifying pain points in scaling
-    * % Rollout vs Experiments
-    * Apps vs the rest of your system
-    * Audience awareness     
-* There are many methodologies
-    * Why agile? Or why not?
-    * Don’t be dogmatic!
-    * A generalized methodology
-        * 4 Ps: Plan, Progress, Postmortem, Proclaim
-        * + 3 Ps...
-* How things go wrong
-    * Bad estimation
-    * Ratholes
-    * Build the right thing vs build the thing right
-    * Individual vs issues
-    * How to get back on track—or change track
-
-Homework:
-
-* Compare your individual Product Development Prioritization worksheets as a team and create a team Product Development Prioritization till end of Semester [Submit your homework here](https://goo.gl/forms/laUgXyAt00Sgevna2)
-
-Readings:
-
-* [#now, #next, #later: Roadmaps without the Drudgery](https://medium.com/@noah_weiss/now-next-later-roadmaps-without-the-drudgery-1cfe65656645) - Noah Weiss
-* [Manage your time like Google invests its resources: 70/20/10](https://medium.com/@noah_weiss/manage-your-time-like-google-invests-its-resources-70-20-10-3bb4d600abaa) - Noah Weiss
-* [Babe Ruth and Feature Lists](https://medium.com/bringing-the-donuts/babe-ruth-and-feature-lists-1818bb8c6ca8) - Ken Norton
-* ["Shipping beats perfection" explained](http://bjk5.com/post/60760280107/shipping-beats-perfection-explained) - Ben Kamens
-* [Product Strategy Means Saying No](http://blog.intercom.io/product-strategy-means-saying-no/) - Des Traynor
-* [#12 Burnout](https://soundcloud.com/hearstartup/12-burnout) - StartUp podcast
-* [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) - Henrik Kniberg
-* [Agility Follows an S-Curve](https://medium.com/@sandofsky/agility-follows-an-s-curve-9c9f48610bd1#.t0iwqxpba) - Ben Sandofsky
 
 ---
 
@@ -194,39 +47,6 @@ Learning objectives:
 
 * Students learn how to be responsive to unplanned situations and team dynamics during development of their products
 
-Lecture ([slides]()):
-
-* Managing the process
-    * Handling Hi-Tempo Situations
-        * Critical bugs
-        * Security breaches
-        * Traffic spikes
-        * Exceptional use cases
-        * Situation control while firefighting
-    * Moving Plutonium
-        * Keeping the calm
-* Managing the team
-    * Leading through transparency
-    * Setting team tone
-    * Interpersonal dynamics
-    * Post mortems / retros
-
-Readings:
-
-* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/) - John Allspaw (**read it twice!**)
-* [The five keys to a successful Google team](https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/) - Julia Rozovsky
-* [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
-* [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
-* [On product vision drift](http://tilde.club/~goldman/index.html#10-12-14) - Jason Goldman
-* [Kim Scott’s Framework for Being a Better Boss](https://readthink.com/kim-scott-s-framework-for-being-a-better-boss-6b1a81434ab#.wquqphw96) - Erik Devaney
-* [Dis-Org Chart](https://soundcloud.com/hearstartup/20-disorg-chart) - Startup Podcast (podcast)
-* [Don’t create a sense of urgency, foster a sense of purpose.](https://medium.com/@kimber_lockhart/don-t-create-a-sense-of-urgency-foster-a-sense-of-purpose-724e309ecdb0#.wi6lgz9nl) - Kimber Lockhart
-
-Homework:
-
-* Perform a **Blameless Post-Mortem**, at least two stories, five whys each (also see John Allspaw's article in the readings) [Submit Work Here](https://goo.gl/forms/vQoc3ABQybmusehn1)
-* Read the readings for the next class (Class 4)
-
 ---
 
 ### Session 6: Product + Development III (Return of the Product Manager)
@@ -234,32 +54,6 @@ Homework:
 Learning Objectives:
 
 * Students learn how to assess and improve product quality
-
-Lecture ([slides]()):
-
-* Product quality
-    * Software quality vs product quality
-    * Bugs
-        * Severity and coverage
-        * Prioritization: which bugs to fix and when
-    * Architecture
-        * Bottleneck analysis
-    * Technical debt
-        * When to repay debt—or not
-        * Refactoring
-* Pre-mortems
-    * When and how
-
-Readings:
-
-* [The Product Hacking Ecosystem](https://codeascraft.com/2012/01/04/the-product-hacking-ecosystem/) - Andrew Morrisson
-* [Towards an understanding of technical debt](https://medium.com/@kellan/towards-an-understanding-of-technical-debt-ae0f97cc0553#.gnagui3yo) - Kellan Elliott-McCrea
-* [The 30 Best Pieces of Advice for Entrepreneurs in 2015](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2015/) - First Round Review
-
-Homework:
-
-* Complete the pre-mortem you started in class
-* Read the readings for the next class
 
 ---
 
@@ -269,8 +63,6 @@ Learning objectives:
 
 * Students learn how product managers can effectively incorporate additional sources of requirements, including security, privacy, legal, regulatory compliance, and ethics.
 
-Lecture ([slides]()):
-
 ---
 
 ### Session 8: Product + Product Managers (The Last Product Manager)
@@ -278,16 +70,3 @@ Lecture ([slides]()):
 Learning objectives:
 
 * Students test their understanding of product management against practicing PMs
-
-Lecture ([slides]()):
-
-* Guest panel
-    * Students discuss their understanding of PM with Guests
-
-Readings:
-
-* [Your Life Is Tetris. Stop Playing It Like Chess.](https://medium.com/life-learning/your-life-is-tetris-stop-playing-it-like-chess-4baac6b2750d#.3ssygw3n0) - Tor Bair
-
-Homework:
-
-* None
