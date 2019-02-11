@@ -46,7 +46,7 @@ Readings:
 * [The Five Traps of High-Stakes Decision Making](https://hbr.org/2013/11/the-five-traps-of-high-stakes-decision-making) - Michael C. Mankins
 * [The Art of Waiting](https://medium.com/hackerpreneur-magazine/the-art-of-waiting-6ebb3ebae144) - Ajay Rajani
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
-* Optional: [NY Product Conference 2017 Notes](https://medium.com/pminsider/build-products-users-want-2018-new-york-product-conference-highlights-639526403222)
+* Optional: [NY Product Conference 2018 Notes](https://medium.com/pminsider/highlights-from-new-york-product-conference-2018-c694eb404d3b)
 
 Homework:
 * Create the initial version of your **Narrative, System Diagram & Wedge** for your project
