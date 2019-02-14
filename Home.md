@@ -6,6 +6,39 @@ Learning objectives:
 
 * Students learn the basics of end-to-end product management and begin to develop their Startup Studio product strategies.
 
+Lecture ([slides](https://drive.google.com/open?id=1-o0GcxcQW7A-Z8FKmQUmQj8133j-8B5F2e_FLIyloXA)):
+
+* Preview of the entire course
+* Introduction to product management
+    * Six phases of a big project (and how to counter)
+    * 4 D’s of PM 
+    * What is a PM? (hint: it’s not a Project Manager: line vs dot)
+    * The Product part vs the Management part
+    * What does a PM do and not do
+    * Heads up vs heads down
+* Directionality
+    * [Illustration](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e) that this is not a linear process
+    * @goldman’s fog metaphor
+    * Xeno’s paradox
+* Developing a meaningful and impactful product strategy
+    * Review basic product strategy
+        * Narrative
+        * System Diagram
+        * Wedges
+        * NCP
+        * Scaffolding and stubbing your product
+    * Modeling for high impact
+        * Why high impact is where startups live
+        * Audience 
+            * 1/9/90 rule
+            * How it changes as your startup changes
+            * Early Adopters 
+        * Applying to your basic strategy
+    * Long vs short-term strategy
+        * Product strategy (vision + goals) vs product roadmap (features + NCP)
+        * Setting Goals
+* Q&A
+
 Readings:
 
 * [Evolution of the Product Manager](https://queue.acm.org/detail.cfm?id=2683579) - Ellen Chisa
