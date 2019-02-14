@@ -48,6 +48,15 @@ Readings:
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
 * Optional: [NY Product Conference 2018 Notes](https://medium.com/pminsider/highlights-from-new-york-product-conference-2018-c694eb404d3b)
 
+Homework:
+
+* Create your Narrative
+* Create the initial version of your System Diagram & Wedge
+* Take a sample product (or your own!)
+* Create a Market Size & Initial Audience 
+* Fill out a rev of the goals sheet, take a stab at features
+* Read this week’s readings and the readings for the next class
+
 ---
 
 ### Session 2: Product + Design (Revenge of the Users)
