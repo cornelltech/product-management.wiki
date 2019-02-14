@@ -26,7 +26,6 @@ Lecture ([slides](https://drive.google.com/open?id=1-o0GcxcQW7A-Z8FKmQUmQj8133j-
         * System Diagram
         * Wedges
         * NCP
-        * Scaffolding and stubbing your product
     * Modeling for high impact
         * Why high impact is where startups live
         * Audience 
@@ -34,10 +33,6 @@ Lecture ([slides](https://drive.google.com/open?id=1-o0GcxcQW7A-Z8FKmQUmQj8133j-
             * How it changes as your startup changes
             * Early Adopters 
         * Applying to your basic strategy
-    * Long vs short-term strategy
-        * Product strategy (vision + goals) vs product roadmap (features + NCP)
-        * Setting Goals
-* Q&A
 
 Readings:
 
