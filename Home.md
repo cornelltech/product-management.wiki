@@ -17,19 +17,19 @@ Readings:
 
 ---
 
-### Session 2: Product + Data (Attack of the Data)
-
-Learning Objectives:
-
-* Students learn how to effectively leverage data during the product development process
-
----
-
-### Session 3: Product + Design (Revenge of the Users)
+### Session 2: Product + Design (Revenge of the Users)
 
 Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
+
+---
+
+### Session 3: Product + Data (Attack of the Data)
+
+Learning Objectives:
+
+* Students learn how to effectively leverage data during the product development process
 
 ---
 
