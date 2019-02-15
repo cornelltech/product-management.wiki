@@ -45,12 +45,12 @@ Readings:
 
 Homework:
 
+* Create an Audience Map of your project (BigCo or Startup)
+* Hold a Audience Workshop with your team
+  * Create a second Audience Map with your team
 * Create your Narrative
-* Create the initial version of your System Diagram & Wedge
-* Take a sample product (or your own!)
-* Create a Market Size & Initial Audience 
-* Fill out a rev of the goals sheet, take a stab at features
-* Read this week’s readings and the readings for the next class
+* Create the initial version of your System Mind Map & Wedge
+* Define a Market Size & Initial Audience
 
 ---
 
