@@ -45,7 +45,7 @@ Readings:
 
 Homework:
 
-* Create an Audience Map of your project (BigCo or Startup)
+* Create an Audience Map of your project (from BigCo or Startup)
 * Hold a Audience Workshop with your team
   * Create a second Audience Map with your team
 * Create your Narrative
