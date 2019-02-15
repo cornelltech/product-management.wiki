@@ -43,7 +43,7 @@ Readings:
 * [Bootstrap Your Network With A High Value Niche Use Case](http://avc.com/2015/07/bootstrap-your-network-with-a-high-value-niche-use-case/) - Fred Wilson
 * Optional: [NY Product Conference 2018 Notes](https://medium.com/pminsider/highlights-from-new-york-product-conference-2018-c694eb404d3b)
 
-Homework:
+Homework ([worksheet](https://drive.google.com/open?id=1H7x1eThifNd6furNAcXhZt5nxq_9OP74)):
 
 * Create an Audience Map of your project (from BigCo or Startup)
 * Hold a Audience Workshop with your team
