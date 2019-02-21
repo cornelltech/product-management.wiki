@@ -77,6 +77,17 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
+Readings:
+
+* [Product + Data, 101](http://drjasondavis.com/blog/2015/4/9/product-data-and-your-startup) - Jason Davis
+* [The Experiment Experiment](http://www.npr.org/sections/money/2016/01/15/463237871/episode-677-the-experiment-experiment) - Planet Money (podcast)
+* [Funnel Optimization 101](http://500.co/get-more-conversions-now-funnel-optimization-101) - 500 Startups
+* [Usability Testing Hints, Tips and Guidelines](http://www.uxforthemasses.com/usability-testing/) - Neil Turner
+* [Net Promoter](http://en.wikipedia.org/wiki/Net_Promoter) - Wikipedia
+* [Growth vs Retention](http://avc.com/2015/07/growth-vs-retention/) - Fred Wilson
+* [What Good Metrics Look Like](https://medium.com/@martyweiner/what-good-metrics-look-like-3d075a96b026) - Marty Weiner
+* [Don’t trust A/B testing](https://uxdesign.cc/dont-trust-a-b-testing-8865d06d9d74) - Michal Pařízek
+
 ---
 
 ### Session 4: Product + Development Part I (A New Product)
