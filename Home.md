@@ -89,6 +89,13 @@ Readings:
 * [Four Questions Towards Understanding User Adoption of Your Product](https://medium.com/@joshelman/four-questions-to-understanding-adoption-8fc499910e8a) - Josh Elman
 * [The 7-Step-Paul-Rand Logo-Test](https://medium.com/entrepreneur-s-handbook/the-7-step-paul-rand-logo-test-5c7b546af17b#.4ztfhozd4) - Dave Schools
 
+Homework:
+
+* Take your project (BigCo or Startup)
+    * Draw your Product Loop
+    * Revise your Goals/Features sheet
+* Read the readings for the next class
+
 ---
 
 ### Session 3: Product + Data (Attack of the Data)
