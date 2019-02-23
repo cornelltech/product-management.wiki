@@ -60,6 +60,26 @@ Learning objectives:
 
 * Students learn the key points where product management and design intersect, understanding the right questions to ask product designers
 
+Lecture ([slides](https://drive.google.com/open?id=1t56nTimOObC_v2-JRvnYb5LxLDYMRots_SgCv9qQ8yA)):
+
+* A PM’s approach to design
+    * Completeness: What are the loops?
+    * Focus: Where is the call to action?
+    * Simplicity: The best design is no design
+    * Scalability: How to leverage design frameworks and style guides
+    * Flexibility: Leaving space for variation and iteration
+    * Speed: Why speed and responsiveness matters
+* A PM’s relationship with designers
+    * Understanding your skills and your designer's skills
+        * Differentiation between: Interaction Design, Visual Design, Graphic Design, Illustration
+        * What to leverage, how, and when
+    * Arming your designers with knowledge early on (and not arming them with your opinions after execution)
+        * The risk of placing design in a waterfall
+    * How to provide feedback
+        * Criticism vs feedback
+        * Facts vs opinions
+        * Creating a problem to solve vs dictating opinions
+
 Readings:
 
 * [What Designers can Learn from Product Managers](https://medium.com/@joulee/what-designers-can-learn-from-pms-3aa285f511bc#.ymruetf4e) - Julie Zhuo
