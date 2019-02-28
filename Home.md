@@ -124,6 +124,13 @@ Readings:
 * [What Good Metrics Look Like](https://medium.com/@martyweiner/what-good-metrics-look-like-3d075a96b026) - Marty Weiner
 * [Don’t trust A/B testing](https://uxdesign.cc/dont-trust-a-b-testing-8865d06d9d74) - Michal Pařízek
 
+Homework:
+
+* Take your project (BigCo or Startup)
+    * Build your Data Dashboard Worksheet
+    * Draw your dashboard
+* Read the readings for the next class
+
 ---
 
 ### Session 4: Product + Development Part I (A New Product)
