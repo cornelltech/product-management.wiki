@@ -104,6 +104,15 @@ Learning Objectives:
 
 * Students learn how to effectively leverage data during the product development process
 
+Lecture ([slides](https://drive.google.com/open?id=1wpNO2b5OCUb8XW1sR_gRns55bELJ7-jn7xcH3mwCncU)):
+
+* Raw data & measurement 
+    * Types of Data available and how to leverage them
+* Inferring causal relationships
+    * Segments, Cohorts
+* Improving, optimizing, and socializing 
+    * Experiments, Funnels, Dashboards
+
 Readings:
 
 * [Product + Data, 101](http://drjasondavis.com/blog/2015/4/9/product-data-and-your-startup) - Jason Davis
