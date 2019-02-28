@@ -128,7 +128,7 @@ Readings:
 * [Chapter 2 of Mythical Man Month](https://www.cs.drexel.edu/~yfcai/CS451/RequiredReadings/MythicalManMonth.pdf) - Fred Brooks
 * [The Agile Manifesto](https://agilemanifesto.org/)
 * [The 12 Principles of Agile Software](https://agilemanifesto.org/principles.html)
-* First answer from: [Why are software development task estimations regularly off by a factor of 2-3?](https://www.quora.com/Why-are-software-development-task-estimations-regularly-off-by-a-factor-of-2-3) - Michael Wolfe
+* First answer from [Why are software development task estimations regularly off by a factor of 2-3?](https://www.quora.com/Why-are-software-development-task-estimations-regularly-off-by-a-factor-of-2-3) - Michael Wolfe
 * [Agility Follows An S Curve](https://medium.com/@sandofsky/agility-follows-an-s-curve-9c9f48610bd1#.t0iwqxpba) - Ben Sandofsky
 * [Toxic developers considered harmful](https://medium.com/@jgefroh/toxic-developers-considered-harmful-f7ea1494d4c0) - Joseph Gefroh
 * Optional: [The New Methodology](https://martinfowler.com/articles/newMethodology.html) - Martin Fowler
