@@ -139,6 +139,16 @@ Learning objectives:
 
 * Students learn the building blocks about how product development teams come together to build products
 
+Lecture ([slides](https://drive.google.com/open?id=1yzs-yOa9BtKtpM4ua88Nh5XMh70oGNKumcJNK0d72-A)):
+
+* Establishing product goals
+    * Identifying features for each goal
+    * Categorizing features to establish a prioritization
+* Development processes and methodologies
+    * Why we need them
+    * How we got here, from waterfall to agile
+    * How to evaluate development methodologies
+
 Readings:
 
 * [Chapter 2 of Mythical Man Month](https://www.cs.drexel.edu/~yfcai/CS451/RequiredReadings/MythicalManMonth.pdf) - Fred Brooks
@@ -149,6 +159,12 @@ Readings:
 * [Toxic developers considered harmful](https://medium.com/@jgefroh/toxic-developers-considered-harmful-f7ea1494d4c0) - Joseph Gefroh
 * Optional: [The New Methodology](https://martinfowler.com/articles/newMethodology.html) - Martin Fowler
 * Optional: [State of Agile 2018](https://martinfowler.com/articles/agile-aus-2018.html) - Martin Fowler
+
+Homework:
+
+* Complete the features on your goal sheets
+* Map out features into the prioritization framework
+* Then revisit your goal sheets to prioritize your features
 
 ---
 
