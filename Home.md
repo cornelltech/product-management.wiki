@@ -172,7 +172,40 @@ Homework:
 
 Learning objectives:
 
-* Students learn how to be responsive to unplanned situations and team dynamics during development of their products
+* Students learn how to create a product roadmap, why roadmaps are necessary, how product teams work, and how to conduct a retrospective.
+
+Lecture ([slides](https://drive.google.com/open?id=1VSw3LMXwpKDzyZS59v9XLpB9ePGmqAmiC11cZogUfns)):
+
+* Roadmaps to Stories
+    * What is a roadmap
+    * The elements of a roadmap
+    * Why does a roadmap exist?
+    * How can a roadmap go wrong?
+* Teams
+    * Who is on a product or development team?
+    * How are teams structured?
+    * How do you scale beyond one team?
+* Stories
+    * What is a story?
+    * How are they used?
+    * How do they relate to epics and the roadmap?
+* Retrospectives
+    * What is a retrospective?
+    * Why do teams need them?
+
+Homework:
+
+* Revisit your prioritization sheets to create a roadmap covering your work for the rest of the semester
+    * Based on the worksheet on slide 26 in the lecture slides
+
+* Conduct a Retrospective with your team about Sprint 2.
+    * Use a whiteboard. Take a picture and submit it.
+    * Make sure to include action items
+    * Use one of these three formats
+        * Start / Stop / Continue
+        * Mad / Sad / Glad
+        * The Four L's
+    * _N.B.: Retrospectives are safe spaces for your teams, so we will not share this homework in class._
 
 ---
 
