@@ -195,13 +195,13 @@ Lecture ([slides](https://drive.google.com/open?id=1VSw3LMXwpKDzyZS59v9XLpB9ePGm
 
 Homework:
 
-* Revisit your prioritization sheets to create a roadmap covering your work for the rest of the semester
-    * Based on the worksheet on slide 26 in the lecture slides
+* Revisit your prioritization sheets to create a roadmap covering your work for the rest of the semester.
+    * Based on the worksheet on slide 26 in the lecture slides.
 
 * Conduct a Retrospective with your team about Sprint 2.
     * Use a whiteboard. Take a picture and submit it.
-    * Make sure to include action items
-    * Use one of these three formats
+    * Make sure to include action items.
+    * Use one of these three formats.
         * Start / Stop / Continue
         * Mad / Sad / Glad
         * The Four L's
