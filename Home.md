@@ -197,7 +197,6 @@ Homework:
 
 * Revisit your prioritization sheets to create a roadmap covering your work for the rest of the semester.
     * Based on the worksheet on slide 26 in the lecture slides.
-
 * Conduct a Retrospective with your team about Sprint 2.
     * Use a whiteboard. Take a picture and submit it.
     * Make sure to include action items.
@@ -206,6 +205,7 @@ Homework:
         * Mad / Sad / Glad
         * The Four L's
     * _N.B.: Retrospectives are safe spaces for your teams, so we will not share this homework in class._
+* Read the readings for the next class
 
 ---
 
@@ -213,7 +213,7 @@ Homework:
 
 Learning Objectives:
 
-* Students learn how to assess and improve product quality
+* Students learn how to assess and improve product quality and increase speed of execution in their team
 
 Readings:
 
