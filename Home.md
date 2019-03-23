@@ -215,6 +215,20 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality
 
+Readings:
+
+* [The Big Redesign in the Sky](http://www.luckymethod.com/2013/03/the-big-redesign-in-the-sky/) - Robert C. Martin
+* [Tradable Quality Hypothesis](https://martinfowler.com/bliki/TradableQualityHypothesis.html) - Martin Fowler
+* [TechnicalDebt](https://martinfowler.com/bliki/TechnicalDebt.html) - Martin Fowler
+* [TechnicalDebtQuadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) - Martin Fowler
+* [Debt Metaphor](https://www.youtube.com/watch?v=pqeJFYwnkjE) - Ward Cunningham
+* [The Human Cost of Tech Debt](https://daedtech.com/human-cost-tech-debt/) - Erik Dietrich
+* [Blameless PostMortems and a Just Culture ](https://codeascraft.com/2012/05/22/blameless-postmortems/) - John Allspaw (**read it twice!**)
+* [The five keys to a successful Google team](https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/) - Julia Rozovsky
+* [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
+* [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
+
+
 ---
 
 ### Session 7: Product + The World (The Product Manager Awakens)
