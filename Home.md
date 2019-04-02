@@ -215,6 +215,17 @@ Learning Objectives:
 
 * Students learn how to assess and improve product quality and increase speed of execution in their team
 
+Lecture ([slides](https://drive.google.com/open?id=1TaJpCHzJD3odBIiVT263xDg8uzC3RhvlHBB_c-KwtIk)):
+
+* Retrospective Retrospective
+    * A discussion on how our retrospectives went
+* Kanban
+    * Some history
+    * Creating flow in your development team
+* Breaking down stories
+* Bugs, Maintenance, and Technical Debt
+* Pre-Mortems
+
 Readings:
 
 * [The Big Redesign in the Sky](http://www.luckymethod.com/2013/03/the-big-redesign-in-the-sky/) - Robert C. Martin
@@ -228,6 +239,9 @@ Readings:
 * [No need to squish every bug](https://medium.com/@terjeofnorway/why-we-don-t-need-to-fix-all-bugs-a6c7627b2d16#.sjsdszr41) - Terje Karlsen
 * [An Easy 10 step guide to fixing bugs in software](https://medium.com/@keewonhong/an-easy-10-step-guide-to-fixing-bugs-in-software-83a43c5329a9#.4yskqwv6w) - Kee-Won Hong
 
+Homework:
+
+* Complete your pre-mortem (with your team)
 
 ---
 
