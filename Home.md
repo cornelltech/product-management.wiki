@@ -251,6 +251,16 @@ Learning objectives:
 
 * Students learn how product managers can effectively incorporate additional sources of requirements, including security, privacy, legal, regulatory compliance, and ethics.
 
+Readings:
+
+* [Your Apps Know Where You Were Last Night, and They’re Not Keeping It Secret](https://www.nytimes.com/interactive/2018/12/10/business/location-data-privacy-apps.html) - The New York Times
+* [Web Accessibility Standards](https://www.dfa.cornell.edu/policy/policies/web-accessibility-standards) - Cornell University
+* [Understanding Accessibility](https://material.io/design/usability/accessibility.html#understanding-accessibility) - Google Material Design
+* [The EU General Data Protection Regulation (GDPR)](https://www.youtube.com/watch?v=ED4lYu-0t5Y) - European Parliament
+* [License Update](https://signal.org/blog/license-update/) - Signal
+* Optional: [An accessible process for inclusive design (Google I/O '18)](https://www.youtube.com/watch?v=TAzkrXTGEOM) - Google
+
+
 ---
 
 ### Session 8: Product + Product Managers (The Last Product Manager)
